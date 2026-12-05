@@ -17,11 +17,6 @@ content="Blood Test Hyderabad, Full Body Checkup, Home Blood Collection, Diagnos
 <meta name="author"
 content="Medi Health">
 
-<!-- Website favicon: Medi Health logo -->
-<link rel="icon" type="image/png" sizes="48x48" href="images/logo.png">
-<link rel="icon" type="image/png" sizes="192x192" href="images/logo.png">
-<link rel="apple-touch-icon" href="images/logo.png">
-
 <link rel="stylesheet" href="style.css">
 
 <style>
@@ -250,208 +245,88 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
 </style>
 
 
-
-<style>
-/* ==========================================================
-   MEDI HEALTH — MOBILE RESPONSIVE LAYOUT FIX
-   Desktop styles remain unchanged; these rules apply to tablets
-   and phones only.
-   ========================================================== */
-*, *::before, *::after { box-sizing: border-box; }
-html { width: 100%; max-width: 100%; overflow-x: clip; }
-body { width: 100%; max-width: 100%; overflow-x: clip; }
-img, video, iframe { max-width: 100%; }
-
-@media (min-width: 601px) and (max-width: 900px) {
-  .header .header-container { flex-wrap: wrap; justify-content: center; gap: 12px; }
-  .header .navbar { display:flex; flex-wrap:wrap; justify-content:center; gap:12px 18px; }
-  .header .medi-search-wrap.header-search { flex: 1 1 100%; width:100%; max-width:560px; order:5; margin:6px auto 0; }
-  .hero-content, .about-grid, .booking-wrapper, .contact-grid { grid-template-columns:1fr; }
-  .package-grid, .text-only-package-grid { grid-template-columns:repeat(2,minmax(0,1fr)) !important; }
-}
-
+<style id="medihealth-mobile-section-fix">
+html { scroll-behavior:smooth; scroll-padding-top:90px; }
+#videos { scroll-margin-top:90px; }
+#packages { scroll-margin-top:90px; }
 @media (max-width: 600px) {
-  html, body { overflow-x:hidden !important; }
-  .container { width:100% !important; max-width:100% !important; padding-left:16px !important; padding-right:16px !important; margin-left:auto !important; margin-right:auto !important; }
-  section { padding-top:38px !important; padding-bottom:38px !important; }
-  .section-title { margin-bottom:22px !important; padding-left:4px; padding-right:4px; }
-  .section-title h2 { font-size:25px !important; line-height:1.25 !important; }
-  .section-title p { font-size:14px !important; line-height:1.55 !important; }
-
-  /* Header: compact stacked layout; all navigation remains visible */
-  .header { position:relative !important; top:auto !important; z-index:1000; width:100%; }
-  .header .header-container { display:flex !important; flex-direction:column !important; align-items:stretch !important; justify-content:center !important; gap:10px !important; padding-top:10px !important; padding-bottom:12px !important; }
-  .header .logo { display:flex !important; justify-content:center !important; width:100% !important; margin:0 auto !important; }
-  .header .logo img { display:block !important; width:auto !important; max-width:165px !important; height:auto !important; max-height:58px !important; object-fit:contain !important; }
-  .header .navbar { display:grid !important; grid-template-columns:repeat(3,minmax(0,1fr)) !important; width:100% !important; gap:5px !important; margin:0 !important; padding:0 !important; text-align:center !important; }
-  .header .navbar a { display:flex !important; justify-content:center !important; align-items:center !important; min-height:36px !important; padding:7px 3px !important; margin:0 !important; font-size:12px !important; line-height:1.2 !important; white-space:normal !important; }
-  .header .header-buttons { display:grid !important; grid-template-columns:1fr 1fr !important; gap:8px !important; width:100% !important; margin:0 !important; }
-  .header .header-buttons a { display:flex !important; justify-content:center !important; align-items:center !important; min-height:42px !important; padding:9px 6px !important; margin:0 !important; font-size:12px !important; white-space:nowrap !important; }
-  .header .medi-search-wrap.header-search { display:flex !important; flex:0 0 auto !important; width:100% !important; max-width:100% !important; min-width:0 !important; margin:0 !important; order:5 !important; padding:5px 10px !important; }
-  .header .medi-search-wrap.header-search input { min-width:0 !important; width:100% !important; font-size:16px !important; }
-  #mediSearchSuggestions.medi-search-suggestions { min-width:0 !important; max-width:calc(100vw - 24px) !important; max-height:55vh !important; }
-
-  /* Hero and content sections */
-  .hero, .hero-overlay { width:100% !important; min-height:0 !important; }
-  .hero-content { display:grid !important; grid-template-columns:1fr !important; gap:22px !important; padding-top:28px !important; padding-bottom:30px !important; }
-  .hero-left, .hero-right { width:100% !important; min-width:0 !important; text-align:center !important; }
-  .hero-left h1 { font-size:30px !important; line-height:1.18 !important; margin:12px 0 !important; }
-  .hero-left p { font-size:14px !important; line-height:1.6 !important; }
-  .hero-buttons { display:flex !important; flex-wrap:wrap !important; justify-content:center !important; gap:10px !important; }
-  .hero-buttons a { min-height:44px !important; padding:11px 16px !important; }
-  .hero-features { display:grid !important; grid-template-columns:1fr !important; gap:8px !important; }
-  .hero-visual { width:100% !important; max-width:420px !important; margin:0 auto !important; }
-  .hero-static { display:block !important; width:100% !important; height:auto !important; object-fit:contain !important; }
-  .hero-bike { max-width:38% !important; height:auto !important; }
-
-  .about-grid, .booking-wrapper, .contact-grid { display:grid !important; grid-template-columns:1fr !important; gap:22px !important; }
-  .about-image, .about-content, .booking-left, .booking-right, .contact-info, .contact-map { width:100% !important; min-width:0 !important; }
-  .about-image img { width:100% !important; height:auto !important; min-height:0 !important; max-height:320px !important; object-fit:contain !important; }
-  .stats-grid, .why-grid, .steps { display:grid !important; grid-template-columns:repeat(2,minmax(0,1fr)) !important; gap:12px !important; }
-  .stat-card, .why-card, .step { min-width:0 !important; padding:14px 10px !important; }
-
-  /* Package cards: one clear card per row */
-  .package-grid, .text-only-package-grid { display:grid !important; grid-template-columns:minmax(0,1fr) !important; width:100% !important; max-width:100% !important; gap:18px !important; margin-top:22px !important; }
-  .package-card, .text-only-package-card { width:100% !important; min-width:0 !important; margin:0 !important; }
-  .package-ad-image, .package-card img { display:block !important; width:100% !important; height:auto !important; max-height:360px !important; min-height:0 !important; padding:8px !important; object-fit:contain !important; }
-  .package-content, .text-only-package-card .package-content { padding:17px !important; }
-  .text-only-package-card h3, .package-card h3 { font-size:19px !important; line-height:1.35 !important; }
-  .text-only-package-card .package-price, .package-price { font-size:25px !important; }
-  .package-content p { font-size:14px !important; line-height:1.55 !important; }
-  .package-content .primary-btn { display:inline-flex !important; justify-content:center !important; align-items:center !important; min-height:44px !important; max-width:100% !important; padding:11px 18px !important; }
-
-  /* Search, video, forms, maps and footer */
-  .medi-search-status { font-size:13px !important; line-height:1.45 !important; padding:0 8px !important; }
-  .video-container { width:100% !important; margin:18px auto 0 !important; border-radius:12px !important; }
-  .video-container video { width:100% !important; height:auto !important; }
-  #bookingForm { width:100% !important; }
-  #bookingForm input, #bookingForm select, #bookingForm textarea { display:block !important; width:100% !important; max-width:100% !important; min-width:0 !important; min-height:44px !important; margin-bottom:12px !important; font-size:16px !important; }
-  #bookingForm button { min-height:46px !important; width:100% !important; }
-  .contact-map iframe { width:100% !important; height:280px !important; }
-  .footer-grid { display:grid !important; grid-template-columns:1fr !important; gap:20px !important; text-align:center !important; }
-  .footer-grid img { max-width:160px !important; height:auto !important; }
-  footer p, footer a { overflow-wrap:anywhere !important; }
-
-  /* Floating contact actions stay inside the screen and do not overlap */
-  #floating-call { right:14px !important; bottom:88px !important; width:48px !important; height:48px !important; font-size:20px !important; }
-  .floating-whatsapp { right:14px !important; bottom:24px !important; width:48px !important; height:48px !important; font-size:22px !important; }
-}
-</style>
-
-
-<style id="medihealth-desktop-layout-fix">
-/* Desktop package layout and anchor spacing */
-html { scroll-padding-top: 115px; }
-#packages { scroll-margin-top: 115px; }
-@media (min-width: 901px) {
-  #packages > .container {
-    width: calc(100% - 64px) !important;
-    max-width: 1320px !important;
-    margin-left: auto !important;
-    margin-right: auto !important;
+  #videos.video-section {
+    display:block !important;
+    height:auto !important;
+    min-height:0 !important;
+    padding:18px 0 8px !important;
+    margin:0 !important;
+    overflow:visible !important;
   }
-  #packages .text-only-package-grid,
-  #packages .package-grid {
-    display: grid !important;
-    width: 100% !important;
-    max-width: 1320px !important;
-    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
-    gap: 26px !important;
-    margin: 30px auto 0 !important;
-    align-items: stretch !important;
+  #videos .section-title { margin:0 0 10px !important; padding:0 !important; }
+  #videos .video-container {
+    width:calc(100% - 24px) !important;
+    max-width:none !important;
+    margin:10px auto 0 !important;
   }
-  #packages .text-only-package-card,
-  #packages .package-card {
-    width: 100% !important;
-    min-width: 0 !important;
-    height: 100% !important;
-    display: flex !important;
-    flex-direction: column !important;
+  #videos .video-container video {
+    display:block !important;
+    width:100% !important;
+    height:auto !important;
+    max-height:260px !important;
+    object-fit:contain !important;
   }
-  #packages .package-ad-image,
-  #packages .package-card img {
-    display: block !important;
-    width: 100% !important;
-    height: 285px !important;
-    max-height: 285px !important;
-    min-height: 0 !important;
-    object-fit: contain !important;
-    object-position: center !important;
-    background: #fff !important;
-    padding: 10px !important;
-  }
-  #packages .package-content {
-    flex: 1 1 auto !important;
-    padding: 20px !important;
-    display: flex !important;
-    flex-direction: column !important;
-    align-items: flex-start !important;
-  }
-  #packages .package-content .primary-btn {
-    margin-top: auto !important;
-  }
-}
-</style>
-
-
-<style id="medihealth-mobile-speed-fix">
-html { scroll-behavior: smooth; scroll-padding-top: 84px; }
-#packages { scroll-margin-top: 84px; }
-@media (max-width: 600px) {
-  .video-section {
-    padding: 22px 0 12px !important;
-    margin: 0 !important;
-  }
-  .video-section .section-title {
-    margin-bottom: 12px !important;
-  }
-  .video-container {
-    width: calc(100% - 28px) !important;
-    margin: 12px auto 0 !important;
-  }
-  #packages {
-    display: block !important;
-    padding: 22px 0 36px !important;
-    margin: 0 !important;
-    min-height: 0 !important;
-    height: auto !important;
+  #packages.packages {
+    display:block !important;
+    position:relative !important;
+    height:auto !important;
+    min-height:0 !important;
+    padding:18px 0 34px !important;
+    margin:0 !important;
+    visibility:visible !important;
+    opacity:1 !important;
+    overflow:visible !important;
   }
   #packages > .container {
-    width: calc(100% - 28px) !important;
-    max-width: none !important;
-    margin: 0 auto !important;
+    display:block !important;
+    width:calc(100% - 24px) !important;
+    max-width:none !important;
+    height:auto !important;
+    min-height:0 !important;
+    margin:0 auto !important;
   }
-  #packages .section-title {
-    margin: 0 0 12px !important;
-  }
+  #packages .section-title { display:block !important; margin:0 0 10px !important; }
+  #packages .medi-search-status { margin:8px 0 12px !important; }
   #packages .package-grid,
   #packages .text-only-package-grid {
-    display: grid !important;
-    grid-template-columns: minmax(0, 1fr) !important;
-    width: 100% !important;
-    max-width: none !important;
-    gap: 16px !important;
-    margin: 16px auto 0 !important;
+    display:grid !important;
+    grid-template-columns:minmax(0,1fr) !important;
+    width:100% !important;
+    max-width:none !important;
+    height:auto !important;
+    min-height:0 !important;
+    margin:12px auto 0 !important;
+    gap:16px !important;
   }
   #packages .package-card,
   #packages .text-only-package-card {
-    width: 100% !important;
-    min-width: 0 !important;
-    height: auto !important;
+    display:flex !important;
+    flex-direction:column !important;
+    width:100% !important;
+    min-width:0 !important;
+    height:auto !important;
+    min-height:0 !important;
+    visibility:visible !important;
+    opacity:1 !important;
   }
-  #packages .package-card img,
-  #packages .package-ad-image {
-    display: block !important;
-    width: 100% !important;
-    height: auto !important;
-    max-height: 270px !important;
-    min-height: 0 !important;
-    aspect-ratio: 4 / 3;
-    object-fit: contain !important;
-    padding: 6px !important;
-    background: #fff !important;
+  #packages .package-ad-image,
+  #packages .package-card img {
+    display:block !important;
+    width:100% !important;
+    height:auto !important;
+    max-height:260px !important;
+    min-height:0 !important;
+    aspect-ratio:4 / 3;
+    object-fit:contain !important;
+    background:#fff !important;
+    padding:6px !important;
   }
-  #packages .package-content { padding: 15px !important; }
+  #packages .package-content { padding:14px !important; }
 }
 </style>
 
@@ -774,61 +649,105 @@ Book Your Test
 </section>
 
 <!-- ================= PACKAGES ================= -->
-<section id="packages" class="packages"><div class="container">
-  <div class="section-title"><h2>Our Health Packages</h2><p>Compare package prices and included tests. Packages are arranged from lowest to highest price.</p></div>
-  <p id="mediSearchStatus" class="medi-search-status" aria-live="polite">Search by test name, related keyword or package name.</p>
-  <div id="mediLocationResult" class="medi-location-result" hidden><strong>Our address</strong><br>NGOs Colony Bus Stop, Plot No. B-725, Ranga Reddy District, Telangana – 500070 <a href="#contact">View contact details</a></div>
-  <div class="package-grid text-only-package-grid">
-<article class="package-card text-only-package-card" data-search="basic profile routine health checkup cbc cbp lipid cholesterol lft liver urea creatinine kidney uric acid tsh thyroid fasting blood sugar fbs glucose diabetes">
-      <img class="package-ad-image" src="images/basic-profile.webp" alt="Basic Profile package poster" loading="eager" fetchpriority="high" decoding="async">
-      <div class="package-content"><h3>Basic Profile</h3><p class="package-price">₹499</p><p>38 tests: CBP (19), Lipid Profile (8), LFT (6), Urea, Creatinine, Uric Acid, TSH and FBS.</p><a href="basic-profile.html" class="primary-btn">View Tests &amp; Book</a></div>
-    </article>
-<article class="package-card text-only-package-card" data-search="basic health screen screening 52 tests cbp cbc lipid profile cholesterol lft liver fasting sugar fbs creatinine urea uric acid tsh thyroid cue urine examination urinalysis">
-      <img class="package-ad-image" src="images/basic-screening.webp" alt="Basic Health Screen Check Up package poster" loading="eager" fetchpriority="high" decoding="async">
-      <div class="package-content"><h3>Basic Health Screen Check Up</h3><p class="package-price">₹699</p><p>52 tests. Poster lists CBP, Lipid Profile, Liver Function Test, Fasting Sugar, Creatinine, Urea, Uric Acid, TSH and Complete Urine Examination (CUE).</p><a href="basic-health-screen-checkup.html" class="primary-btn">View Tests &amp; Book</a></div>
-    </article>
-<article class="package-card text-only-package-card" data-search="advanced screening profile 72 tests cbp cbc hba1c diabetes lipid cholesterol lft liver kft kidney thyroid tsh t3 t4 fbs urine examination iron profile calcium">
-      <img class="package-ad-image" src="images/advanced-screening.webp" alt="Advanced Screening Profile package poster" loading="lazy" decoding="async">
-      <div class="package-content"><h3>Advanced Screening Profile</h3><p class="package-price">₹1,199</p><p>72 tests. Includes Complete Blood Picture (19), HbA1c (3), Lipid Profile (8), LFT (8), KFT (8), Thyroid Profile (3), FBS, Complete Urine Examination (17), Iron Profile (3) and Calcium.</p><a href="advanced-screening-profile.html" class="primary-btn">View Tests &amp; Book</a></div>
-    </article>
-<article class="package-card text-only-package-card" data-search="comprehensive health care 82 tests full body checkup senior elderly cbp cbc esr hba1c diabetes lipid cholesterol lft kft kidney thyroid t3 t4 tsh fbs iron calcium vitamin d b12 phosphorus urine">
-      <img class="package-ad-image" src="images/comprehensive-health-care.webp" alt="Comprehensive Health Care Check Up package poster" loading="lazy" decoding="async">
-      <div class="package-content"><h3>Comprehensive Health Care Check Up</h3><p class="package-price">₹1,699</p><p>82 tests. Includes CBC (20), ESR, HbA1c, Lipid Profile, LFT (8), KFT (8), Thyroid Profile (T3, T4, TSH), FBS, Iron Profile, Calcium, Vitamins D and B12, Phosphorus and Urine Examination.</p><a href="comprehensive-health-care.html" class="primary-btn">View Tests &amp; Book</a></div>
-    </article>
-<article class="package-card text-only-package-card" data-search="arthritis immuno joint pain inflammation 90 tests thyroid testosterone vitamin d cbp cbc esr calcium cue fbs urine microalbumin creatinine hba1c kft lft b12 psa">
-      <img class="package-ad-image" src="images/arthritis-checkup.webp" alt="Arthritis Immuno Full Body Check Up package poster" loading="lazy" decoding="async">
-      <div class="package-content"><h3>Arthritis Immuno Full Body Check Up</h3><p class="package-price">₹2,999</p><p>90 tests. Includes Thyroid Profile, Testosterone, Vitamin D, CBP, ESR, Calcium, CUE, FBS, urine Microalbumin/Creatinine Ratio, HbA1c, KFT, LFT, Vitamin B12 and PSA.</p><a href="arthritis-immuno-checkup.html" class="primary-btn">View Tests &amp; Book</a></div>
-    </article>
-<article class="package-card text-only-package-card" data-search="female advanced profile women woman ladies women health vitamin d ca125 cancer marker calcium cbp urine esr ferritin folic acid hba1c iron kft lipid lft microalbumin thyroid b12">
-      <img class="package-ad-image" src="images/female-advanced-profile.webp" alt="Female Advanced Profile package poster" loading="lazy" decoding="async">
-      <div class="package-content"><h3>Female Advanced Profile</h3><p class="package-price">₹3,299</p><p>18 listed test categories, including Vitamin D, CA-125, Ferritin, HbA1c and Vitamin B12.</p><a href="female-advanced-profile.html" class="primary-btn">View Tests &amp; Book</a></div>
-    </article>
-<article class="package-card text-only-package-card" data-search="women hair fall hair loss hair thinning thyroid tsh vitamin d vitamin b12 iron profile ferritin estradiol e2 cbp blood picture">
-      <img class="package-ad-image" src="images/hair-fall-test.webp" alt="Women's Hair Fall Test package poster" loading="lazy" decoding="async">
-      <div class="package-content"><h3>Women's Hair Fall Test</h3><p class="package-price">₹3,399</p><p>7 listed tests: Thyroid Profile, Vitamin D, Vitamin B12, Iron Profile, Ferritin, Estradiol (E2) and CBP.</p><a href="womens-hair-fall-test.html" class="primary-btn">View Tests &amp; Book</a></div>
-    </article>
-<article class="package-card text-only-package-card" data-search="men mens male health 92 tests prostate psa kidney calcium vitamin d iron thyroid lipid cholesterol b12 cea testosterone hba1c diabetes fbs glucose urine">
-      <img class="package-ad-image" src="images/mens-health-checkup.webp" alt="Men's Health Checkup package poster" loading="lazy" decoding="async">
-      <div class="package-content"><h3>Men's Health Checkup</h3><p class="package-price">₹3,499</p><p>92 tests. Includes PSA, kidney function, calcium, Vitamins D and B12, iron, thyroid function, lipid profile, CEA markers, testosterone, HbA1c, fasting blood sugar and complete urine examination.</p><a href="mens-health-checkup.html" class="primary-btn">View Tests &amp; Book</a></div>
-    </article>
-<article class="package-card text-only-package-card" data-search="cardiac risk heart cardiovascular cardiac markers cholesterol lipid cbp copper esr hba1c iron lft renal kidney testosterone thyroid toxic elements vitamins zinc fasting glucose">
-      <img class="package-ad-image" src="images/cardiac-risk-profile.webp" alt="Cardiac Risk Profile package poster" loading="lazy" decoding="async">
-      <div class="package-content"><h3>Cardiac Risk Profile</h3><p class="package-price">₹4,499</p><p>16 listed test entries, including Cardiac Risk Markers (5) and Renal Profile (5).</p><a href="cardiac-risk-profile.html" class="primary-btn">View Tests &amp; Book</a></div>
-    </article>
-<article class="package-card text-only-package-card" data-search="senior citizen elderly 88 tests cbp cbc esr fbs hba1c lipid cholesterol lft calcium thyroid iron kft kidney vitamin d testosterone homocysteine lipoprotein psa crp lipase amylase phosphorus urine microalbumin cue">
-      <img class="package-ad-image" src="images/senior-citizen-care.webp" alt="Senior Citizen Health Checkup package poster" loading="lazy" decoding="async">
-      <div class="package-content"><h3>Senior Citizen Health Checkup</h3><p class="package-price">₹4,999</p><p>88 tests. Includes CBP, ESR, FBS, HbA1c, Lipid Profile, LFT, Calcium, Thyroid Profile, Iron Profile, KFT, Vitamin D, Testosterone, Homocysteine, Lipoprotein A, PSA, CRP, Lipase, Amylase, Phosphorus and urine tests.</p><a href="senior-citizen-health-checkup.html" class="primary-btn">View Tests &amp; Book</a></div>
-    </article>
-  </div></div></section>
+<section id="packages" class="packages">
+    <div class="container">
+        <div class="section-title">
+            <h2>Our Health Packages</h2>
+            <p>View package prices and the tests included in each package.</p>
+        </div>
+        <p id="mediSearchStatus" class="medi-search-status" aria-live="polite">Search by test name or package name.</p>
+        <div id="mediLocationResult" class="medi-location-result" hidden>
+            <strong>Our address</strong><br>
+            NGOs Colony Bus Stop, Plot No. B-725, Ranga Reddy District, Telangana – 500070
+            <a href="#contact">View contact details</a>
+        </div>
+        <div class="package-grid text-only-package-grid">
+            <div class="package-card text-only-package-card" data-search="basic profile general health routine checkup health screening preventive checkup blood test blood tests lab test diagnostic test cbc complete blood count complete blood picture cbp blood picture haemogram hemogram lipid cholesterol lipid profile fats triglycerides hdl ldl liver function liver function test lft sgpt sgot urea creatinine kidney function renal uric acid gout tsh thyroid thyroid stimulating hormone fasting blood sugar fbs glucose blood glucose diabetes diabetic sugar sugar test wellness routine health checkup">
+                <img class="package-ad-image" src="images/basic-profile.webp" alt="Basic Profile health package advertisement" loading="eager" fetchpriority="high" decoding="async">
+                <div class="package-content">
+                    <h3>Basic Profile</h3>
+                    <p class="package-price">₹499</p>
+                    <p>38 tests: CBP (19), Lipid Profile (8), LFT (6), Urea, Creatinine, Uric Acid, TSH and FBS.</p>
+                    <a href="basic-profile.html" class="primary-btn">View Tests & Book</a>
+                </div>
+            </div>
+            <div class="package-card text-only-package-card" data-search="cardiac risk profile heart cardiac heart health heart checkup cardiovascular heart screening cardiac screening cardiac markers cardiac risk markers cholesterol lipid lipid profile hdl ldl triglycerides peripheral smear smear test blood picture cbp cbc complete blood count complete blood picture copper serum esr erythrocyte sedimentation rate hba1c a1c glycated haemoglobin glycated hemoglobin diabetes sugar glucose fasting blood sugar iron iron profile ferritin liver liver function lft sgpt sgot renal renal profile kidney kidney function urea creatinine testosterone male hormone thyroid thyroid profile tsh tft toxic elements heavy metals vitamin vitamins vitamin profile zinc glucose fasting fasting glucose diabetic blood test health screening">
+                <img class="package-ad-image" src="images/cardiac-risk-profile.webp" alt="Cardiac Risk Profile health package advertisement" loading="lazy" decoding="async">
+                <div class="package-content">
+                    <h3>Cardiac Risk Profile</h3>
+                    <p class="package-price">₹4,499</p>
+                    <p>16 listed test entries, including Cardiac Risk Markers (5) and Renal Profile (5).</p>
+                    <a href="cardiac-risk-profile.html" class="primary-btn">View Tests & Book</a>
+                </div>
+            </div>
+            <div class="package-card text-only-package-card" data-search="female advanced profile women womens woman ladies women health ladies health female health advanced checkup preventive screening vitamin d vitamin d3 25 hydroxy bone health peripheral smear smear test ca 125 ca125 cancer marker ovarian marker calcium cbp cbc complete blood count complete blood picture blood picture complete urine analysis urine test urine routine cue esr erythrocyte sedimentation rate ferritin iron stores folic acid folate b9 vitamin b9 glucose fasting fasting glucose blood sugar sugar diabetes diabetic hba1c a1c glycated haemoglobin iron profile iron kidney profile kft kidney renal kidney function urea creatinine lipid profile cholesterol hdl ldl triglycerides lft liver liver function microalbumin urine albumin thyroid profile tsh tft vitamin b12 b12 cobalamin anaemia anemia health checkup blood test">
+                <img class="package-ad-image" src="images/female-advanced-profile.webp" alt="Female Advanced Profile health package advertisement" loading="lazy" decoding="async">
+                <div class="package-content">
+                    <h3>Female Advanced Profile</h3>
+                    <p class="package-price">₹3,299</p>
+                    <p>18 listed test categories, including Vitamin D, CA-125, Ferritin, HbA1c and Vitamin B12.</p>
+                    <a href="female-advanced-profile.html" class="primary-btn">View Tests & Book</a>
+                </div>
+            </div>
+            <div class="package-card text-only-package-card" data-search="comprehensive health care comprehensive healthcare comprehensive health care check up comprehensive health checkup full body checkup full body health checkup 82 tests eighty two tests senior citizen senior citizens elderly elder care family health complete health screening preventive health checkup annual health checkup general health checkup blood test package complete blood count cbc cbp complete blood picture blood count haemogram hemogram esr erythrocyte sedimentation rate hba1c hb a1c a1c glycated haemoglobin glycated hemoglobin diabetes sugar glucose fasting blood sugar fbs lipid profile cholesterol hdl ldl triglycerides liver function lft sgpt sgot kidney function kft renal urea creatinine thyroid profile thyroid t3 t4 tsh iron profile iron calcium vitamin d vitamin d3 vitamin b12 b12 cobalamin phosphorus phosphate urine examination urine test urinalysis 1699 7600">
+                <img class="package-ad-image" src="images/comprehensive-health-care.webp" alt="Comprehensive Health Care Check Up advertisement – 82 tests" loading="lazy" decoding="async">
+                <div class="package-content">
+                    <h3>Comprehensive Health Care Check Up</h3>
+                    <p class="package-price">₹1,699</p>
+                    <p>82 tests. Includes CBC (20), ESR, HbA1c, Lipid Profile, LFT (8), KFT (8), Thyroid Profile (T3, T4, TSH), FBS, Iron Profile, Calcium, Vitamins D and B12, Phosphorus and Urine Examination.</p>
+                    <a href="comprehensive-health-care.html" class="primary-btn">View Tests & Book</a>
+                </div>
+            </div>
+            <div class="package-card text-only-package-card" data-search="advanced screening profile advanced screening health screening preventive screening 72 tests seventy two tests complete blood picture cbp cbc complete blood count blood count haemogram hemogram hba1c hb a1c a1c glycated haemoglobin glycated hemoglobin diabetes sugar glucose blood sugar lipid profile cholesterol hdl ldl triglycerides liver function lft sgpt sgot kidney function kft renal urea creatinine thyroid profile thyroid t3 t4 tsh fasting blood sugar fbs glucose complete urine examination urine test urinalysis cue urine routine iron profile iron ferritin calcium 1199 4899">
+                <img class="package-ad-image" src="images/advanced-screening.webp" alt="Advanced Screening Profile advertisement – 72 tests" loading="lazy" decoding="async">
+                <div class="package-content">
+                    <h3>Advanced Screening Profile</h3>
+                    <p class="package-price">₹1,199</p>
+                    <p>72 tests. Includes Complete Blood Picture (19), HbA1c (3), Lipid Profile (8), LFT (8), KFT (8), Thyroid Profile (3), Fasting Blood Sugar (1), Complete Urine Examination (17), Iron Profile (3) and Calcium (1).</p>
+                    <a href="advanced-screening-profile.html" class="primary-btn">View Tests & Book</a>
+                </div>
+            </div>
+            <div class="package-card text-only-package-card" data-search="mens health men's health men health male health men's health checkup men health checkup male health checkup 92 tests ninety two tests full body checkup men wellness men's wellness prostate psa prostate specific antigen kidney function renal kft calcium vitamin d vitamin d3 iron iron profile thyroid thyroid function tsh t3 t4 lipid profile cholesterol hdl ldl triglycerides vitamin b12 cobalamin cea tumor marker cea hormone level testosterone male hormone hbA1c hba1c a1c diabetes fasting blood sugar fbs glucose urine examination complete urine examination urinalysis blood test health screening 3499 13999">
+                <img class="package-ad-image" src="images/mens-health-checkup.webp" alt="Men's Health Checkup advertisement – 92 tests" loading="lazy" decoding="async">
+                <div class="package-content">
+                    <h3>Men's Health Checkup</h3>
+                    <p class="package-price">₹3,499</p>
+                    <p>92 tests. Includes PSA, kidney function, calcium, Vitamins D and B12, iron, thyroid function, lipid profile, CEA markers, testosterone, HbA1c, fasting blood sugar and complete urine examination.</p>
+                    <a href="mens-health-checkup.html" class="primary-btn">View Tests & Book</a>
+                </div>
+            </div>
+            <div class="package-card text-only-package-card" data-search="arthritis immuno arthritis immuno full body checkup arthritis check up joint pain joint health inflammation inflammatory profile 90 tests ninety tests thyroid profile tsh testosterone total vitamin d vitamin d3 cbp cbc complete blood picture blood count esr erythrocyte sedimentation rate calcium serum complete urine analysis cue urine test urinalysis fbs fasting blood sugar glucose urine microalbumin creatinine ratio microalbumin kidney albumin hba1c a1c diabetes kidney profile kft renal creatinine liver function lft sgpt sgot vitamin b12 cobalamin psa prostate specific antigen blood test health screening 2999 12999">
+                <img class="package-ad-image" src="images/arthritis-checkup.webp" alt="Arthritis Immuno Full Body Check Up advertisement – 90 tests" loading="lazy" decoding="async">
+                <div class="package-content">
+                    <h3>Arthritis Immuno Full Body Check Up</h3>
+                    <p class="package-price">₹2,999</p>
+                    <p>90 tests. Includes Thyroid Profile, Testosterone, Vitamin D, CBP, ESR, Calcium, CUE, FBS, urine Microalbumin/Creatinine Ratio, HbA1c, KFT, LFT, Vitamin B12 and PSA.</p>
+                    <a href="arthritis-immuno-checkup.html" class="primary-btn">View Tests & Book</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
 <style>
-.text-only-package-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px;align-items:stretch}
-.text-only-package-card{background:#fff;border-radius:16px;box-shadow:0 8px 24px rgba(20,55,90,.10);border:1px solid #e5edf5;display:flex;flex-direction:column}
-.text-only-package-card .package-content{padding:22px;display:flex;flex-direction:column;align-items:flex-start;flex:1}
-.package-ad-image{display:block;width:100%;height:300px;object-fit:contain;background:#f5faff;padding:10px;border-bottom:1px solid #e5edf5}
-.text-only-package-card h3{font-size:20px;margin:0 0 10px;color:#18365b}
-.text-only-package-card .package-price{color:#07894b;font-size:27px;font-weight:800;margin:8px 0 12px}
-.text-only-package-card p{line-height:1.65}.text-only-package-card .primary-btn{margin-top:auto}
-@media(max-width:600px){.package-ad-image{height:auto;max-height:420px}}
+.text-only-package-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 24px;
+    align-items: stretch;
+}
+.text-only-package-card {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(20, 55, 90, .10);
+    border: 1px solid #e5edf5;
+}
+.text-only-package-card .package-content { padding: 28px; }
+.package-ad-image { display:block; width:100%; height:320px; object-fit:contain; background:#f5faff; padding:10px; border-bottom:1px solid #e5edf5; }
+@media (max-width:600px) { .package-ad-image { height:auto; max-height:420px; } }
+.text-only-package-card h3 { font-size: 23px; margin: 0 0 12px; color: #18365b; }
+.text-only-package-card .package-price { color: #07894b; font-size: 30px; font-weight: 800; margin: 8px 0 14px; }
+.text-only-package-card p { line-height: 1.7; }
 </style>
 
 <!-- ================= WHY CHOOSE US ================= -->
@@ -1059,11 +978,13 @@ Fill in your details and our team will contact you shortly to schedule your home
 
 <select required>
     <option value="">Select Health Package</option>
-    <option>Basic Profile</option><option>Basic Health Screen Check Up</option>
-    <option>Advanced Screening Profile</option><option>Comprehensive Health Care Check Up</option>
-    <option>Arthritis Immuno Full Body Check Up</option><option>Female Advanced Profile</option>
-    <option>Women's Hair Fall Test</option><option>Men's Health Checkup</option>
-    <option>Cardiac Risk Profile</option><option>Senior Citizen Health Checkup</option>
+    <option>Basic Profile</option>
+    <option>Cardiac Risk Profile</option>
+    <option>Female Advanced Profile</option>
+    <option>Comprehensive Health Care Check Up</option>
+    <option>Advanced Screening Profile</option>
+    <option>Men's Health Checkup</option>
+    <option>Arthritis Immuno Full Body Check Up</option>
 </select>
 
 <textarea rows="5"
@@ -1586,17 +1507,12 @@ target="_blank">
     const matches=ranked.filter(x=>x.score>0).sort((a,b)=>b.score-a.score).slice(0,5);
     suggestions.innerHTML='';
     matches.forEach(({card})=>{
-      const detailLink=card.querySelector('.package-content a.primary-btn');
-      if(!detailLink) return;
-      const a=document.createElement('a');
-      a.className='medi-suggestion';
-      a.setAttribute('role','option');
-      a.href=detailLink.getAttribute('href');
+      const b=document.createElement('button');b.type='button';b.className='medi-suggestion';b.setAttribute('role','option');
       const title=card.querySelector('h3')?.textContent||'Health package';
       const price=card.querySelector('.package-price')?.textContent||'';
-      a.innerHTML='<span>'+title+'</span><small>'+price+' · View details &amp; book</small>';
-      a.addEventListener('click',hideSuggestions);
-      suggestions.appendChild(a);
+      b.innerHTML='<span>'+title+'</span><small>'+price+' · View package</small>';
+      b.addEventListener('click',()=>{input.value=title;runSearch();hideSuggestions();document.getElementById('packages').scrollIntoView({behavior:'smooth'});});
+      suggestions.appendChild(b);
     });
     if(addressMatch){const b=document.createElement('button');b.type='button';b.className='medi-suggestion';b.setAttribute('role','option');b.innerHTML='<span>Our address</span><small>NGOs Colony Bus Stop · PIN 500070</small>';b.addEventListener('click',()=>{hideSuggestions();document.getElementById('contact').scrollIntoView({behavior:'smooth'});});suggestions.appendChild(b);}
     suggestions.hidden=suggestions.children.length===0;
