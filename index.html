@@ -109,6 +109,77 @@
     <link rel="stylesheet"
     href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
+
+    <style>
+    /* Final image-size and broken-image correction */
+    .about-image img {
+        display: block;
+        width: 100%;
+        height: 460px;
+        min-height: 0;
+        object-fit: contain;
+        object-position: center;
+        background: #f5faff;
+        border-radius: 18px;
+    }
+
+    /* Give package cards more room and make each uploaded poster prominent. */
+    .package-grid {
+        width: 100%;
+        max-width: 1320px;
+        margin: 38px auto 0;
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 30px;
+    }
+
+    .package-card {
+        width: 100%;
+        min-width: 0;
+        border-radius: 18px;
+        overflow: hidden;
+    }
+
+    .package-card img {
+        display: block;
+        width: 100%;
+        height: 430px;
+        padding: 8px;
+        object-fit: contain;
+        object-position: center;
+        background: #fff;
+    }
+
+    .package-content {
+        padding: 22px;
+    }
+
+    @media (max-width: 900px) {
+        .package-grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+        .package-card img {
+            height: 360px;
+        }
+        .about-image img {
+            height: 380px;
+        }
+    }
+
+    @media (max-width: 600px) {
+        .package-grid {
+            grid-template-columns: 1fr;
+            gap: 22px;
+        }
+        .package-card img {
+            height: 390px;
+        }
+        .about-image img {
+            height: 300px;
+        }
+    }
+    </style>
+
     </head>
 
     <body>
@@ -310,7 +381,7 @@
 
     <div class="about-image">
 
-    <img src="images/hero.jpg" alt="Medi Health home blood collection service">
+    <img src="images/medihealth-hero-static.png" alt="Medi Health home blood collection service">
 
     </div>
 
