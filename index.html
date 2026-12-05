@@ -499,6 +499,7 @@ Book Your Test
         </div>
         <div class="package-grid text-only-package-grid">
             <div class="package-card text-only-package-card">
+                <img class="package-ad-image" src="images/Basic%20profile.png" alt="Basic Profile health package advertisement">
                 <div class="package-content">
                     <h3>Basic Profile</h3>
                     <p class="package-price">₹499</p>
@@ -507,6 +508,7 @@ Book Your Test
                 </div>
             </div>
             <div class="package-card text-only-package-card">
+                <img class="package-ad-image" src="images/Cardiac%20risk%20profile.png" alt="Cardiac Risk Profile health package advertisement">
                 <div class="package-content">
                     <h3>Cardiac Risk Profile</h3>
                     <p class="package-price">₹4,499</p>
@@ -515,6 +517,7 @@ Book Your Test
                 </div>
             </div>
             <div class="package-card text-only-package-card">
+                <img class="package-ad-image" src="images/female%20advanced%20profile.png" alt="Female Advanced Profile health package advertisement">
                 <div class="package-content">
                     <h3>Female Advanced Profile</h3>
                     <p class="package-price">₹3,299</p>
@@ -540,6 +543,8 @@ Book Your Test
     border: 1px solid #e5edf5;
 }
 .text-only-package-card .package-content { padding: 28px; }
+.package-ad-image { display:block; width:100%; height:320px; object-fit:contain; background:#f5faff; padding:10px; border-bottom:1px solid #e5edf5; }
+@media (max-width:600px) { .package-ad-image { height:auto; max-height:420px; } }
 .text-only-package-card h3 { font-size: 23px; margin: 0 0 12px; color: #18365b; }
 .text-only-package-card .package-price { color: #07894b; font-size: 30px; font-weight: 800; margin: 8px 0 14px; }
 .text-only-package-card p { line-height: 1.7; }
