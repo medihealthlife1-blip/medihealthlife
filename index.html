@@ -338,6 +338,61 @@ img, video, iframe { max-width: 100%; }
 }
 </style>
 
+
+<style id="medihealth-desktop-layout-fix">
+/* Desktop package layout and anchor spacing */
+html { scroll-padding-top: 115px; }
+#packages { scroll-margin-top: 115px; }
+@media (min-width: 901px) {
+  #packages > .container {
+    width: calc(100% - 64px) !important;
+    max-width: 1320px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+  #packages .text-only-package-grid,
+  #packages .package-grid {
+    display: grid !important;
+    width: 100% !important;
+    max-width: 1320px !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 26px !important;
+    margin: 30px auto 0 !important;
+    align-items: stretch !important;
+  }
+  #packages .text-only-package-card,
+  #packages .package-card {
+    width: 100% !important;
+    min-width: 0 !important;
+    height: 100% !important;
+    display: flex !important;
+    flex-direction: column !important;
+  }
+  #packages .package-ad-image,
+  #packages .package-card img {
+    display: block !important;
+    width: 100% !important;
+    height: 285px !important;
+    max-height: 285px !important;
+    min-height: 0 !important;
+    object-fit: contain !important;
+    object-position: center !important;
+    background: #fff !important;
+    padding: 10px !important;
+  }
+  #packages .package-content {
+    flex: 1 1 auto !important;
+    padding: 20px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+  }
+  #packages .package-content .primary-btn {
+    margin-top: auto !important;
+  }
+}
+</style>
+
 </head>
 
 <body>
@@ -687,7 +742,7 @@ Book Your Test
       <div class="package-content"><h3>Female Advanced Profile</h3><p class="package-price">₹3,299</p><p>18 listed test categories, including Vitamin D, CA-125, Ferritin, HbA1c and Vitamin B12.</p><a href="female-advanced-profile.html" class="primary-btn">View Tests &amp; Book</a></div>
     </article>
 <article class="package-card text-only-package-card" data-search="women hair fall hair loss hair thinning thyroid tsh vitamin d vitamin b12 iron profile ferritin estradiol e2 cbp blood picture">
-      <img class="package-ad-image" src="images/Hair%20fall%20test.png" alt="Women's Hair Fall Test package poster" loading="lazy">
+      <img class="package-ad-image" src="images/Hair%20fall%20test.webp" alt="Women's Hair Fall Test package poster" loading="lazy">
       <div class="package-content"><h3>Women's Hair Fall Test</h3><p class="package-price">₹3,399</p><p>7 listed tests: Thyroid Profile, Vitamin D, Vitamin B12, Iron Profile, Ferritin, Estradiol (E2) and CBP.</p><a href="womens-hair-fall-test.html" class="primary-btn">View Tests &amp; Book</a></div>
     </article>
 <article class="package-card text-only-package-card" data-search="men mens male health 92 tests prostate psa kidney calcium vitamin d iron thyroid lipid cholesterol b12 cea testosterone hba1c diabetes fbs glucose urine">
