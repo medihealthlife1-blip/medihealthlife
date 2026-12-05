@@ -180,6 +180,14 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
 }
 </style>
 
+
+<style>
+.medi-search-wrap{max-width:720px;margin:24px auto 8px;display:flex;align-items:center;gap:12px;background:#fff;border:1px solid #cbd8e6;border-radius:40px;padding:8px 16px;box-shadow:0 5px 18px rgba(20,55,90,.08)}
+.medi-search-wrap i{color:#087bdc}.medi-search-wrap input{flex:1;min-width:0;border:0;outline:0;padding:12px 2px;font:inherit;font-size:16px;background:transparent;color:#18365b}.medi-search-wrap button{border:0;background:#eef5fc;color:#18365b;border-radius:50%;width:32px;height:32px;font-size:23px;cursor:pointer}.medi-search-status{text-align:center;color:#60758d;font-size:14px;margin:8px 0 18px}.medi-location-result{max-width:720px;margin:12px auto 22px;padding:16px 18px;background:#eef8ff;border-left:4px solid #087bdc;border-radius:10px;line-height:1.6}.medi-location-result a{display:inline-block;margin-left:8px;color:#087bdc;font-weight:700}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+#floating-call{position:fixed;right:24px;bottom:142px;z-index:9999;width:64px;height:64px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#0785ed;color:#fff;text-decoration:none;font-size:27px;box-shadow:0 5px 18px rgba(0,0,0,.22)}#floating-call:focus-visible,.medi-search-wrap input:focus-visible{outline:3px solid #ffbf47;outline-offset:3px}
+@media(max-width:600px){#floating-call{right:18px;bottom:132px;width:58px;height:58px}.medi-search-wrap{margin-left:12px;margin-right:12px}}
+</style>
+
 </head>
 
 <body>
@@ -497,8 +505,20 @@ Book Your Test
             <h2>Our Health Packages</h2>
             <p>View package prices and the tests included in each package.</p>
         </div>
+        <div class="medi-search-wrap" role="search">
+            <label class="sr-only" for="mediTestSearch">Search tests or packages</label>
+            <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            <input id="mediTestSearch" type="search" placeholder="Search tests or packages (e.g. TSH, CBC, Vitamin D)" autocomplete="off">
+            <button type="button" id="clearMediSearch" aria-label="Clear search">×</button>
+        </div>
+        <p id="mediSearchStatus" class="medi-search-status" aria-live="polite">Search by test name or package name.</p>
+        <div id="mediLocationResult" class="medi-location-result" hidden>
+            <strong>Our address</strong><br>
+            NGOs Colony Bus Stop, Plot No. B-725, Ranga Reddy District, Telangana – 500070
+            <a href="#contact">View contact details</a>
+        </div>
         <div class="package-grid text-only-package-grid">
-            <div class="package-card text-only-package-card">
+            <div class="package-card text-only-package-card" data-search="basic profile complete blood picture cbp lipid profile liver function test lft urea creatinine uric acid tsh fasting blood sugar fbs glucose">
                 <img class="package-ad-image" src="images/Basic%20profile.png" alt="Basic Profile health package advertisement">
                 <div class="package-content">
                     <h3>Basic Profile</h3>
@@ -507,7 +527,7 @@ Book Your Test
                     <a href="basic-profile.html" class="primary-btn">View Tests & Book</a>
                 </div>
             </div>
-            <div class="package-card text-only-package-card">
+            <div class="package-card text-only-package-card" data-search="cardiac risk profile peripheral smear blood picture cardiac risk markers cbp copper serum esr hba1c iron profile lipid profile lft renal profile testosterone thyroid profile tft toxic elements vitamin profile zinc glucose fasting">
                 <img class="package-ad-image" src="images/Cardiac%20risk%20profile.png" alt="Cardiac Risk Profile health package advertisement">
                 <div class="package-content">
                     <h3>Cardiac Risk Profile</h3>
@@ -516,7 +536,7 @@ Book Your Test
                     <a href="cardiac-risk-profile.html" class="primary-btn">View Tests & Book</a>
                 </div>
             </div>
-            <div class="package-card text-only-package-card">
+            <div class="package-card text-only-package-card" data-search="female advanced profile vitamin d 25 hydroxy peripheral smear ca 125 cancer marker calcium cbp complete urine analysis cue esr ferritin folic acid b9 glucose fasting hba1c iron profile kidney profile kft lipid profile lft microalbumin thyroid profile tft vitamin b12">
                 <img class="package-ad-image" src="images/female%20advanced%20profile.png" alt="Female Advanced Profile health package advertisement">
                 <div class="package-content">
                     <h3>Female Advanced Profile</h3>
@@ -1029,15 +1049,13 @@ medihealthlife1@gmail.com
 
 <i class="fa-solid fa-location-dot"></i>
 
-Pasunuri Nilayam,
+NGOs Colony Bus Stop,
 
-Teachers Colony,
+Plot No. B-725,
 
-Meerpet Road,
+Ranga Reddy District,
 
-Hyderabad,
-
-Telangana
+Telangana - 500070
 
 </p>
 
@@ -1054,7 +1072,7 @@ Book on WhatsApp
 <div class="contact-map">
 
 <iframe
-src="https://www.google.com/maps?q=Meerpet,Hyderabad&output=embed"
+src="https://www.google.com/maps?q=NGOs+Colony+Bus+Stop,+Plot+No.+B-725,+Ranga+Reddy+District,+Telangana+500070&output=embed"
 width="100%"
 height="380"
 style="border:0;border-radius:15px;"
@@ -1124,6 +1142,8 @@ Across Hyderabad.
 
 <p>medihealthlife1@gmail.com</p>
 
+<p>NGOs Colony Bus Stop, Plot No. B-725, Ranga Reddy District, Telangana - 500070</p>
+
 </div>
 
 </div>
@@ -1152,14 +1172,41 @@ target="_blank">
 </a>
 
 
-<!-- Back to Top -->
+<!-- Floating Phone Call button -->
+<a id="floating-call" href="tel:+918331961700" aria-label="Call Medi Health at 8331961700" title="Call Medi Health">
+    <i class="fa-solid fa-phone" aria-hidden="true"></i>
+</a>
 
-<button id="topBtn">
 
-<i class="fa-solid fa-arrow-up"></i>
-
-</button>
-
+<script>
+(function(){
+  const input=document.getElementById('mediTestSearch');
+  if(!input) return;
+  const cards=Array.from(document.querySelectorAll('.text-only-package-card'));
+  const status=document.getElementById('mediSearchStatus');
+  const clear=document.getElementById('clearMediSearch');
+  const locationBox=document.getElementById('mediLocationResult');
+  const addressTerms=['ngos colony','b-725','ranga reddy','500070','telangana','address','location'];
+  function runSearch(){
+    const q=input.value.trim().toLowerCase();
+    const words=q.split(/\s+/).filter(Boolean);
+    let shown=0;
+    cards.forEach(card=>{
+      const hay=(card.innerText+' '+(card.getAttribute('data-search')||'')).toLowerCase();
+      const match=!q || words.every(word=>hay.includes(word));
+      card.hidden=!match;
+      if(match) shown++;
+    });
+    const addressMatch=!!q && addressTerms.some(term=>q.includes(term) || term.includes(q));
+    locationBox.hidden=!addressMatch;
+    if(!q) status.textContent='Search by test name or package name.';
+    else if(addressMatch && shown===0) status.textContent='Address found.';
+    else status.textContent=shown+' package'+(shown===1?'':'s')+' found'+(addressMatch?' • Address also found.':'.');
+  }
+  input.addEventListener('input',runSearch);
+  clear.addEventListener('click',()=>{input.value='';runSearch();input.focus();});
+})();
+</script>
 
 <script src="script.js"></script>
 
