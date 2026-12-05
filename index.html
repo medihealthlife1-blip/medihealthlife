@@ -621,6 +621,24 @@ Book Your Test
                     <a href="advanced-screening-profile.html" class="primary-btn">View Tests & Book</a>
                 </div>
             </div>
+            <div class="package-card text-only-package-card" data-search="mens health men's health men health male health men's health checkup men health checkup male health checkup 92 tests ninety two tests full body checkup men wellness men's wellness prostate psa prostate specific antigen kidney function renal kft calcium vitamin d vitamin d3 iron iron profile thyroid thyroid function tsh t3 t4 lipid profile cholesterol hdl ldl triglycerides vitamin b12 cobalamin cea tumor marker cea hormone level testosterone male hormone hbA1c hba1c a1c diabetes fasting blood sugar fbs glucose urine examination complete urine examination urinalysis blood test health screening 3499 13999">
+                <img class="package-ad-image" src="images/mens-health-checkup.webp" alt="Men's Health Checkup advertisement – 92 tests">
+                <div class="package-content">
+                    <h3>Men's Health Checkup</h3>
+                    <p class="package-price">₹3,499</p>
+                    <p>92 tests. Includes PSA, kidney function, calcium, Vitamins D and B12, iron, thyroid function, lipid profile, CEA markers, testosterone, HbA1c, fasting blood sugar and complete urine examination.</p>
+                    <a href="mens-health-checkup.html" class="primary-btn">View Tests & Book</a>
+                </div>
+            </div>
+            <div class="package-card text-only-package-card" data-search="arthritis immuno arthritis immuno full body checkup arthritis check up joint pain joint health inflammation inflammatory profile 90 tests ninety tests thyroid profile tsh testosterone total vitamin d vitamin d3 cbp cbc complete blood picture blood count esr erythrocyte sedimentation rate calcium serum complete urine analysis cue urine test urinalysis fbs fasting blood sugar glucose urine microalbumin creatinine ratio microalbumin kidney albumin hba1c a1c diabetes kidney profile kft renal creatinine liver function lft sgpt sgot vitamin b12 cobalamin psa prostate specific antigen blood test health screening 2999 12999">
+                <img class="package-ad-image" src="images/arthritis-immuno-checkup.webp" alt="Arthritis Immuno Full Body Check Up advertisement – 90 tests">
+                <div class="package-content">
+                    <h3>Arthritis Immuno Full Body Check Up</h3>
+                    <p class="package-price">₹2,999</p>
+                    <p>90 tests. Includes Thyroid Profile, Testosterone, Vitamin D, CBP, ESR, Calcium, CUE, FBS, urine Microalbumin/Creatinine Ratio, HbA1c, KFT, LFT, Vitamin B12 and PSA.</p>
+                    <a href="arthritis-immuno-checkup.html" class="primary-btn">View Tests & Book</a>
+                </div>
+            </div>
         </div>
     </div>
 </section>
@@ -879,6 +897,8 @@ Fill in your details and our team will contact you shortly to schedule your home
     <option>Female Advanced Profile</option>
     <option>Comprehensive Health Care Check Up</option>
     <option>Advanced Screening Profile</option>
+    <option>Men's Health Checkup</option>
+    <option>Arthritis Immuno Full Body Check Up</option>
 </select>
 
 <textarea rows="5"
@@ -1345,7 +1365,25 @@ target="_blank">
     'calcium':['comprehensive health care','advanced screening'],
     'comprehensive health care':['full body','82 tests','senior citizen'],
     '82':['comprehensive health care','82 tests'],
-    '72':['advanced screening','72 tests']
+    '72':['advanced screening','72 tests'],
+    'men':['mens health','male health','testosterone','psa'],
+    'mens':['men health','male health','prostate','testosterone'],
+    'male':['mens health','testosterone','psa','prostate'],
+    'prostate':['psa','mens health','male health'],
+    'psa':['prostate','mens health','male health'],
+    'testosterone':['male hormone','mens health','male health'],
+    'cea':['tumor marker','mens health'],
+    'arthritis':['joint pain','esr','arthritis immuno'],
+    'joint':['arthritis','esr','vitamin d','calcium'],
+    'joints':['arthritis','joint pain','calcium'],
+    'inflammation':['esr','arthritis','arthritis immuno'],
+    'immuno':['arthritis','arthritis immuno','90 tests'],
+    'microalbumin':['urine albumin','kidney','arthritis immuno'],
+    'creatinine ratio':['microalbumin','urine albumin','arthritis'],
+    '90':['arthritis immuno','90 tests'],
+    '92':['mens health','92 tests'],
+    'mens health':['male health','prostate','testosterone'],
+    'arthritis immuno':['joint pain','inflammation','90 tests']
   };
   function norm(x){return (x||'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();}
   function levenshtein(a,b){
