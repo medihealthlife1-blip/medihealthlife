@@ -1375,12 +1375,17 @@ target="_blank">
     const matches=ranked.filter(x=>x.score>0).sort((a,b)=>b.score-a.score).slice(0,5);
     suggestions.innerHTML='';
     matches.forEach(({card})=>{
-      const b=document.createElement('button');b.type='button';b.className='medi-suggestion';b.setAttribute('role','option');
+      const detailLink=card.querySelector('.package-content a.primary-btn');
+      if(!detailLink) return;
+      const a=document.createElement('a');
+      a.className='medi-suggestion';
+      a.setAttribute('role','option');
+      a.href=detailLink.getAttribute('href');
       const title=card.querySelector('h3')?.textContent||'Health package';
       const price=card.querySelector('.package-price')?.textContent||'';
-      b.innerHTML='<span>'+title+'</span><small>'+price+' · View package</small>';
-      b.addEventListener('click',()=>{input.value=title;runSearch();hideSuggestions();document.getElementById('packages').scrollIntoView({behavior:'smooth'});});
-      suggestions.appendChild(b);
+      a.innerHTML='<span>'+title+'</span><small>'+price+' · View details &amp; book</small>';
+      a.addEventListener('click',hideSuggestions);
+      suggestions.appendChild(a);
     });
     if(addressMatch){const b=document.createElement('button');b.type='button';b.className='medi-suggestion';b.setAttribute('role','option');b.innerHTML='<span>Our address</span><small>NGOs Colony Bus Stop · PIN 500070</small>';b.addEventListener('click',()=>{hideSuggestions();document.getElementById('contact').scrollIntoView({behavior:'smooth'});});suggestions.appendChild(b);}
     suggestions.hidden=suggestions.children.length===0;
