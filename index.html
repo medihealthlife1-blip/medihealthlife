@@ -1,1147 +1,1163 @@
-    <!DOCTYPE html>
-    <html lang="en">
+<!DOCTYPE html>
+<html lang="en">
 
-    <head>
+<head>
 
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Medi Health | Blood Test at Home Hyderabad</title>
+<title>Medi Health | Blood Test at Home Hyderabad</title>
 
-    <meta name="description"
-    content="Professional Blood Test at Home in Hyderabad. Home Sample Collection, Full Body Checkups, Health Packages and Diagnostics.">
+<meta name="description"
+content="Professional Blood Test at Home in Hyderabad. Home Sample Collection, Full Body Checkups, Health Packages and Diagnostics.">
 
-    <meta name="keywords"
-    content="Blood Test Hyderabad, Full Body Checkup, Home Blood Collection, Diagnostics">
+<meta name="keywords"
+content="Blood Test Hyderabad, Full Body Checkup, Home Blood Collection, Diagnostics">
 
-    <meta name="author"
-    content="Medi Health">
+<meta name="author"
+content="Medi Health">
 
-    <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css">
 
-    <style>
-    /* MediHealthLife image fixes and larger package cards */
-    .about-image img {
-        display: block;
-        width: 100%;
-        min-height: 320px;
-        height: 420px;
-        object-fit: cover;
-        border-radius: 16px;
-    }
+<style>
+/* MediHealthLife image fixes and larger package cards */
+.about-image img {
+    display: block;
+    width: 100%;
+    min-height: 320px;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 16px;
+}
 
+.package-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+    align-items: stretch;
+}
+
+.package-card {
+    overflow: hidden;
+    min-width: 0;
+}
+
+.package-card img {
+    display: block;
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+    padding: 10px;
+    background: #fff;
+}
+
+.package-content {
+    padding: 20px;
+}
+
+@media (max-width: 900px) {
     .package-grid {
-        display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 28px;
-        align-items: stretch;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
-
-    .package-card {
-        overflow: hidden;
-        min-width: 0;
-    }
-
     .package-card img {
-        display: block;
-        width: 100%;
+        height: 260px;
+    }
+}
+
+@media (max-width: 600px) {
+    .package-grid {
+        grid-template-columns: 1fr;
+    }
+    .package-card img {
+        height: 280px;
+    }
+    .about-image img {
         height: 300px;
-        object-fit: contain;
-        padding: 10px;
-        background: #fff;
-    }
-
-    .package-content {
-        padding: 20px;
-    }
-
-    @media (max-width: 900px) {
-        .package-grid {
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-        }
-        .package-card img {
-            height: 260px;
-        }
-    }
-
-    @media (max-width: 600px) {
-        .package-grid {
-            grid-template-columns: 1fr;
-        }
-        .package-card img {
-            height: 280px;
-        }
-        .about-image img {
-            height: 300px;
-            min-height: 0;
-        }
-    }
-    </style>
-
-
-    <style>
-    /* MediHealthLife additions */
-    .call-btn { white-space: nowrap; }
-    .video-section { padding: 70px 0; background: #f5faff; }
-    .video-container {
-        width: 100%;
-        max-width: 850px;
-        margin: 30px auto 0;
-        overflow: hidden;
-        border-radius: 15px;
-        background: #000;
-        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
-    }
-    .video-container video { display: block; width: 100%; height: auto; }
-    </style>
-
-
-    <link rel="preconnect"
-    href="https://fonts.googleapis.com">
-
-    <link rel="preconnect"
-    href="https://fonts.gstatic.com"
-    crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
-    rel="stylesheet">
-
-    <link rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-
-
-    <style>
-    /* Final image-size and broken-image correction */
-    .about-image img {
-        display: block;
-        width: 100%;
-        height: 460px;
         min-height: 0;
-        object-fit: contain;
-        object-position: center;
-        background: #f5faff;
-        border-radius: 18px;
     }
+}
+</style>
 
-    /* Give package cards more room and make each uploaded poster prominent. */
+
+<style>
+/* MediHealthLife additions */
+.call-btn { white-space: nowrap; }
+.video-section { padding: 70px 0; background: #f5faff; }
+.video-container {
+    width: 100%;
+    max-width: 850px;
+    margin: 30px auto 0;
+    overflow: hidden;
+    border-radius: 15px;
+    background: #000;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+.video-container video { display: block; width: 100%; height: auto; }
+</style>
+
+
+<link rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+href="https://fonts.gstatic.com"
+crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+
+<style>
+/* Final image-size and broken-image correction */
+.about-image img {
+    display: block;
+    width: 100%;
+    height: 460px;
+    min-height: 0;
+    object-fit: contain;
+    object-position: center;
+    background: #f5faff;
+    border-radius: 18px;
+}
+
+/* Give package cards more room and make each uploaded poster prominent. */
+.package-grid {
+    width: 100%;
+    max-width: 1320px;
+    margin: 38px auto 0;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+}
+
+.package-card {
+    width: 100%;
+    min-width: 0;
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+.package-card img {
+    display: block;
+    width: 100%;
+    height: 430px;
+    padding: 8px;
+    object-fit: contain;
+    object-position: center;
+    background: #fff;
+}
+
+.package-content {
+    padding: 22px;
+}
+
+@media (max-width: 900px) {
     .package-grid {
-        width: 100%;
-        max-width: 1320px;
-        margin: 38px auto 0;
-        display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 30px;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
-
-    .package-card {
-        width: 100%;
-        min-width: 0;
-        border-radius: 18px;
-        overflow: hidden;
-    }
-
     .package-card img {
-        display: block;
-        width: 100%;
-        height: 430px;
-        padding: 8px;
-        object-fit: contain;
-        object-position: center;
-        background: #fff;
+        height: 360px;
     }
-
-    .package-content {
-        padding: 22px;
+    .about-image img {
+        height: 380px;
     }
+}
 
-    @media (max-width: 900px) {
-        .package-grid {
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-        }
-        .package-card img {
-            height: 360px;
-        }
-        .about-image img {
-            height: 380px;
-        }
+@media (max-width: 600px) {
+    .package-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
     }
-
-    @media (max-width: 600px) {
-        .package-grid {
-            grid-template-columns: 1fr;
-            gap: 22px;
-        }
-        .package-card img {
-            height: 390px;
-        }
-        .about-image img {
-            height: 300px;
-        }
+    .package-card img {
+        height: 390px;
     }
-    </style>
+    .about-image img {
+        height: 300px;
+    }
+}
+</style>
 
-    </head>
+</head>
 
-    <body>
+<body>
 
-    <!-- ================= HEADER ================= -->
+<!-- ================= HEADER ================= -->
 
-    <header class="header">
+<header class="header">
 
-    <div class="container header-container">
+<div class="container header-container">
 
-    <a href="#home" class="logo">
+<a href="#home" class="logo">
 
-    <img src="images/logo.png"
-    alt="Medi Health">
+<img src="images/logo.png"
+alt="Medi Health">
 
-    </a>
+</a>
 
-    <nav class="navbar">
+<nav class="navbar">
 
-    <a href="#home">Home</a>
+<a href="#home">Home</a>
 
-    <a href="#about">About</a>
+<a href="#about">About</a>
 
-    <a href="#packages">Packages</a>
+<a href="#packages">Packages</a>
 
-    <a href="#videos">Videos</a>
+<a href="#videos">Videos</a>
 
-    <a href="#booking">Book Test</a>
+<a href="#booking">Book Test</a>
 
-    <a href="#contact">Contact</a>
+<a href="#contact">Contact</a>
 
-    </nav>
+</nav>
 
-    <div class="header-buttons">
+<div class="header-buttons">
 
-    <a href="tel:+918331961700"
-    class="call-btn">
+<a href="tel:+918331961700"
+class="call-btn">
 
-    <i class="fa-solid fa-phone"></i>
+<i class="fa-solid fa-phone"></i>
 
++91 8331961700
+
+</a>
+
+<a href="https://wa.me/918331961700"
+target="_blank"
+class="whatsapp-btn">
+
+<i class="fa-brands fa-whatsapp"></i>
+
+WhatsApp
+
+</a>
+
+</div>
+
+</div>
+
+</header>
+
+
+<!-- ================= HERO ================= -->
+
+<section
+class="hero"
+id="home">
+
+<div class="hero-overlay">
+
+<div class="container hero-content">
+
+<div class="hero-left">
+
+<span class="hero-tag">
+
+Trusted Home Diagnostics
+
+</span>
+
+<h1>
+
+Professional Blood Test
+at Home
+
+</h1>
+
+<p>
+
+Book doorstep blood sample collection across Hyderabad.
+
+Fast collection,
+trusted diagnostics,
+digital reports
+and affordable health packages.
+
+</p>
+
+<div class="hero-buttons">
+
+<a href="#booking"
+class="primary-btn">
+
+Book a Test
+
+</a>
+
+<a href="#packages"
+class="secondary-btn">
+
+View Packages
+
+</a>
+
+</div>
+
+<div class="hero-features">
+
+<div>
+
+<i class="fa-solid fa-house-medical"></i>
+
+Home Collection
+
+</div>
+
+<div>
+
+<i class="fa-solid fa-file-medical"></i>
+
+Digital Reports
+
+</div>
+
+<div>
+
+<i class="fa-solid fa-user-doctor"></i>
+
+Expert Staff
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- ================= MOVING BIKE HERO ================= -->
+
+<div class="hero-right">
+
+<div class="hero-visual">
+
+<!-- Stationary NABL + Accuracy image -->
+
+<img
+class="hero-static"
+src="images/medihealth-hero-static.png"
+alt="Medi Health - NABL Certified Labs and 100% Accuracy Reports">
+
+
+<!-- Moving bike -->
+
+<img
+class="hero-bike"
+src="images/medihealth-bike-moving.png"
+alt=""
+aria-hidden="true">
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ================= ABOUT ================= -->
+
+<section id="about" class="about">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2>About Medi Health</h2>
+
+<p>
+
+Professional Home Blood Sample Collection across Hyderabad with trusted laboratory partners.
+
+</p>
+
+</div>
+
+<div class="about-grid">
+
+<div class="about-image">
+
+<img src="images/medihealth-hero-static.png" alt="Medi Health home blood collection service">
+
+</div>
+
+<div class="about-content">
+
+<h3>Your Health is Our Priority</h3>
+
+<p>
+
+Medi Health offers convenient doorstep blood sample collection with reliable diagnostic services. Our trained professionals ensure safe sample collection while delivering accurate reports quickly.
+
+</p>
+
+<ul>
+
+<li><i class="fa-solid fa-circle-check"></i> Home Sample Collection</li>
+
+<li><i class="fa-solid fa-circle-check"></i> Affordable Health Packages</li>
+
+<li><i class="fa-solid fa-circle-check"></i> Digital Reports</li>
+
+<li><i class="fa-solid fa-circle-check"></i> Experienced Collection Staff</li>
+
+<li><i class="fa-solid fa-circle-check"></i> Customer Support</li>
+
+</ul>
+
+<a href="#booking" class="primary-btn">
+
+Book Your Test
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ================= STATISTICS ================= -->
+
+<section class="stats">
+
+<div class="container">
+
+<div class="stats-grid">
+
+<div class="stat-card">
+
+<h2>10K+</h2>
+
+<p>Happy Patients</p>
+
+</div>
+
+<div class="stat-card">
+
+<h2>100+</h2>
+
+<p>Health Packages</p>
+
+</div>
+
+<div class="stat-card">
+
+<h2>100%</h2>
+
+<p>Professional Collection</p>
+
+</div>
+
+<div class="stat-card">
+
+<h2>24×7</h2>
+
+<p>Booking Support</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- ================= VIDEOS ================= -->
+<section id="videos" class="video-section">
+    <div class="container">
+        <div class="section-title">
+            <h2>MediHealthLife Videos</h2>
+            <p>Know more about our healthcare services.</p>
+        </div>
+        <div class="video-container">
+            <video controls preload="metadata" playsinline>
+                <source
+                    src="videos/WhatsApp%20Video%202026-11-20%20at%205.04.35%20PM.mp4"
+                    type="video/mp4">
+                Your browser does not support video playback.
+            </video>
+        </div>
+    </div>
+</section>
+
+<!-- ================= PACKAGES ================= -->
+<section id="packages" class="packages">
+    <div class="container">
+        <div class="section-title">
+            <h2>Our Health Packages</h2>
+            <p>View package prices and the tests included in each package.</p>
+        </div>
+        <div class="package-grid text-only-package-grid">
+            <div class="package-card text-only-package-card">
+                <div class="package-content">
+                    <h3>Basic Profile</h3>
+                    <p class="package-price">₹499</p>
+                    <p>38 tests: CBP (19), Lipid Profile (8), LFT (6), Urea, Creatinine, Uric Acid, TSH and FBS.</p>
+                    <a href="basic-profile.html" class="primary-btn">View Tests & Book</a>
+                </div>
+            </div>
+            <div class="package-card text-only-package-card">
+                <div class="package-content">
+                    <h3>Cardiac Risk Profile</h3>
+                    <p class="package-price">₹4,499</p>
+                    <p>16 listed test entries, including Cardiac Risk Markers (5) and Renal Profile (5).</p>
+                    <a href="cardiac-risk-profile.html" class="primary-btn">View Tests & Book</a>
+                </div>
+            </div>
+            <div class="package-card text-only-package-card">
+                <div class="package-content">
+                    <h3>Female Advanced Profile</h3>
+                    <p class="package-price">₹3,299</p>
+                    <p>18 listed test categories, including Vitamin D, CA-125, Ferritin, HbA1c and Vitamin B12.</p>
+                    <a href="female-advanced-profile.html" class="primary-btn">View Tests & Book</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+.text-only-package-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 24px;
+    align-items: stretch;
+}
+.text-only-package-card {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(20, 55, 90, .10);
+    border: 1px solid #e5edf5;
+}
+.text-only-package-card .package-content { padding: 28px; }
+.text-only-package-card h3 { font-size: 23px; margin: 0 0 12px; color: #18365b; }
+.text-only-package-card .package-price { color: #07894b; font-size: 30px; font-weight: 800; margin: 8px 0 14px; }
+.text-only-package-card p { line-height: 1.7; }
+</style>
+
+<!-- ================= WHY CHOOSE US ================= -->
+
+<section class="why-us">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2>Why Choose Medi Health?</h2>
+
+<p>
+
+Quality diagnostics with professional home sample collection.
+
+</p>
+
+</div>
+
+<div class="why-grid">
+
+<div class="why-card">
+
+<i class="fa-solid fa-house-medical"></i>
+
+<h3>Home Collection</h3>
+
+<p>
+
+Doorstep blood sample collection across Hyderabad.
+
+</p>
+
+</div>
+
+<div class="why-card">
+
+<i class="fa-solid fa-user-doctor"></i>
+
+<h3>Experienced Staff</h3>
+
+<p>
+
+Professionally trained sample collection team.
+
+</p>
+
+</div>
+
+<div class="why-card">
+
+<i class="fa-solid fa-file-medical"></i>
+
+<h3>Digital Reports</h3>
+
+<p>
+
+Reports delivered through WhatsApp and Email.
+
+</p>
+
+</div>
+
+<div class="why-card">
+
+<i class="fa-solid fa-clock"></i>
+
+<h3>Quick Service</h3>
+
+<p>
+
+Easy booking and fast sample collection.
+
+</p>
+
+</div>
+
+<div class="why-card">
+
+<i class="fa-solid fa-shield-heart"></i>
+
+<h3>Safe Collection</h3>
+
+<p>
+
+Strict hygiene and safety protocols.
+
+</p>
+
+</div>
+
+<div class="why-card">
+
+<i class="fa-solid fa-wallet"></i>
+
+<h3>Affordable Packages</h3>
+
+<p>
+
+Comprehensive health checkups at reasonable prices.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ================= HOW IT WORKS ================= -->
+
+<section class="how-it-works">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2>How It Works</h2>
+
+</div>
+
+<div class="steps">
+
+<div class="step">
+
+<span>1</span>
+
+<h3>Book Your Test</h3>
+
+<p>
+
+Book online or call us.
+
+</p>
+
+</div>
+
+<div class="step">
+
+<span>2</span>
+
+<h3>Home Collection</h3>
+
+<p>
+
+Sample collected from your doorstep.
+
+</p>
+
+</div>
+
+<div class="step">
+
+<span>3</span>
+
+<h3>Laboratory Testing</h3>
+
+<p>
+
+Samples processed by trusted partner labs.
+
+</p>
+
+</div>
+
+<div class="step">
+
+<span>4</span>
+
+<h3>Receive Reports</h3>
+
+<p>
+
+Digital reports sent to your phone and email.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ================= BOOK A TEST ================= -->
+
+<section id="booking" class="booking">
+
+<div class="container">
+
+<div class="booking-wrapper">
+
+<div class="booking-left">
+
+<h2>Book a Blood Test</h2>
+
+<p>
+
+Fill in your details and our team will contact you shortly to schedule your home sample collection.
+
+</p>
+
+<img src="images/logo.png" alt="Medi Health">
+
+</div>
+
+<div class="booking-right">
+
+<form id="bookingForm">
+
+<input type="text" placeholder="Full Name" required>
+
+<input type="email" placeholder="Email Address">
+
+<input type="tel" placeholder="Mobile Number" required>
+
+<input type="date" required>
+
+<input type="text" placeholder="City" required>
+
+<input type="text" placeholder="Location" required>
+
+<select required>
+    <option value="">Select Health Package</option>
+    <option>Basic Profile</option>
+    <option>Cardiac Risk Profile</option>
+    <option>Female Advanced Profile</option>
+</select>
+
+<textarea rows="5"
+placeholder="Additional Message"></textarea>
+
+<button type="submit"
+class="primary-btn">
+
+Book Now
+
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ================= TESTIMONIALS ================= -->
+
+<section class="testimonials">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2>What Our Patients Say</h2>
+
+<p>
+
+Trusted by families across Hyderabad.
+
+</p>
+
+</div>
+
+<div class="testimonial-grid">
+
+<div class="testimonial-card">
+
+<div class="stars">
+
+★★★★★
+
+</div>
+
+<p>
+
+Excellent doorstep blood collection service. Reports were delivered quickly and the staff was very professional.
+
+</p>
+
+<h4>Ramesh Kumar</h4>
+
+<span>Hyderabad</span>
+
+</div>
+
+<div class="testimonial-card">
+
+<div class="stars">
+
+★★★★★
+
+</div>
+
+<p>
+
+Affordable packages and hassle-free booking. Highly recommended.
+
+</p>
+
+<h4>Sneha Reddy</h4>
+
+<span>Hyderabad</span>
+
+</div>
+
+<div class="testimonial-card">
+
+<div class="stars">
+
+★★★★★
+
+</div>
+
+<p>
+
+Very hygienic collection process. Received reports on WhatsApp the same day.
+
+</p>
+
+<h4>Anil Sharma</h4>
+
+<span>Hyderabad</span>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ================= FAQ ================= -->
+
+<section class="faq">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2>Frequently Asked Questions</h2>
+
+</div>
+
+<div class="faq-item">
+
+<button class="faq-question">
+
+Do you collect blood samples at home?
+
+</button>
+
+<div class="faq-answer">
+
+Yes. We provide doorstep blood sample collection across Hyderabad.
+
+</div>
+
+</div>
+
+<div class="faq-item">
+
+<button class="faq-question">
+
+How can I book a blood test?
+
+</button>
+
+<div class="faq-answer">
+
+You can book through WhatsApp, phone call, or by filling out the booking form on this website.
+
+</div>
+
+</div>
+
+<div class="faq-item">
+
+<button class="faq-question">
+
+How will I receive my reports?
+
+</button>
+
+<div class="faq-answer">
+
+Reports are delivered digitally via WhatsApp and Email.
+
+</div>
+
+</div>
+
+<div class="faq-item">
+
+<button class="faq-question">
+
+Do you provide full body health packages?
+
+</button>
+
+<div class="faq-answer">
+
+Yes. We offer multiple preventive health packages for men, women, and senior citizens.
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ================= CONTACT ================= -->
+
+<section id="contact" class="contact">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2>Contact Us</h2>
+
+<p>
+
+Reach us anytime for bookings and enquiries.
+
+</p>
+
+</div>
+
+<div class="contact-grid">
+
+<div class="contact-info">
+
+<h3>Medi Health</h3>
+
+<p>
+
+<i class="fa-solid fa-phone"></i>
+
+<a href="tel:+918331961700">
     +91 8331961700
-
-    </a>
-
-    <a href="https://wa.me/918331961700"
-    target="_blank"
-    class="whatsapp-btn">
-
-    <i class="fa-brands fa-whatsapp"></i>
-
-    WhatsApp
-
-    </a>
-
-    </div>
-
-    </div>
-
-    </header>
-
-
-    <!-- ================= HERO ================= -->
-
-    <section
-    class="hero"
-    id="home">
-
-    <div class="hero-overlay">
-
-    <div class="container hero-content">
-
-    <div class="hero-left">
-
-    <span class="hero-tag">
-
-    Trusted Home Diagnostics
-
-    </span>
-
-    <h1>
-
-    Professional Blood Test
-    at Home
-
-    </h1>
-
-    <p>
-
-    Book doorstep blood sample collection across Hyderabad.
-
-    Fast collection,
-    trusted diagnostics,
-    digital reports
-    and affordable health packages.
-
-    </p>
-
-    <div class="hero-buttons">
-
-    <a href="#booking"
-    class="primary-btn">
-
-    Book a Test
-
-    </a>
-
-    <a href="#packages"
-    class="secondary-btn">
-
-    View Packages
-
-    </a>
-
-    </div>
-
-    <div class="hero-features">
-
-    <div>
-
-    <i class="fa-solid fa-house-medical"></i>
-
-    Home Collection
-
-    </div>
-
-    <div>
-
-    <i class="fa-solid fa-file-medical"></i>
-
-    Digital Reports
-
-    </div>
-
-    <div>
-
-    <i class="fa-solid fa-user-doctor"></i>
-
-    Expert Staff
-
-    </div>
-
-    </div>
-
-    </div>
-
-
-    <!-- ================= MOVING BIKE HERO ================= -->
-
-    <div class="hero-right">
-
-    <div class="hero-visual">
-
-    <!-- Stationary NABL + Accuracy image -->
-
-    <img
-    class="hero-static"
-    src="images/medihealth-hero-static.png"
-    alt="Medi Health - NABL Certified Labs and 100% Accuracy Reports">
-
-
-    <!-- Moving bike -->
-
-    <img
-    class="hero-bike"
-    src="images/medihealth-bike-moving.png"
-    alt=""
-    aria-hidden="true">
-
-    </div>
-
-    </div>
-
-    </div>
-
-    </div>
-
-    </section>
-
-
-    <!-- ================= ABOUT ================= -->
-
-    <section id="about" class="about">
-
-    <div class="container">
-
-    <div class="section-title">
-
-    <h2>About Medi Health</h2>
-
-    <p>
-
-    Professional Home Blood Sample Collection across Hyderabad with trusted laboratory partners.
-
-    </p>
-
-    </div>
-
-    <div class="about-grid">
-
-    <div class="about-image">
-
-    <img src="images/medihealth-hero-static.png" alt="Medi Health home blood collection service">
-
-    </div>
-
-    <div class="about-content">
-
-    <h3>Your Health is Our Priority</h3>
-
-    <p>
-
-    Medi Health offers convenient doorstep blood sample collection with reliable diagnostic services. Our trained professionals ensure safe sample collection while delivering accurate reports quickly.
-
-    </p>
-
-    <ul>
-
-    <li><i class="fa-solid fa-circle-check"></i> Home Sample Collection</li>
-
-    <li><i class="fa-solid fa-circle-check"></i> Affordable Health Packages</li>
-
-    <li><i class="fa-solid fa-circle-check"></i> Digital Reports</li>
-
-    <li><i class="fa-solid fa-circle-check"></i> Experienced Collection Staff</li>
-
-    <li><i class="fa-solid fa-circle-check"></i> Customer Support</li>
-
-    </ul>
-
-    <a href="#booking" class="primary-btn">
-
-    Book Your Test
-
-    </a>
-
-    </div>
-
-    </div>
-
-    </div>
-
-    </section>
-
-
-    <!-- ================= STATISTICS ================= -->
-
-    <section class="stats">
-
-    <div class="container">
-
-    <div class="stats-grid">
-
-    <div class="stat-card">
-
-    <h2>10K+</h2>
-
-    <p>Happy Patients</p>
-
-    </div>
-
-    <div class="stat-card">
-
-    <h2>100+</h2>
-
-    <p>Health Packages</p>
-
-    </div>
-
-    <div class="stat-card">
-
-    <h2>100%</h2>
-
-    <p>Professional Collection</p>
-
-    </div>
-
-    <div class="stat-card">
-
-    <h2>24×7</h2>
-
-    <p>Booking Support</p>
-
-    </div>
-
-    </div>
-
-    </div>
-
-    </section>
-
-
-
-    <!-- ================= VIDEOS ================= -->
-    <section id="videos" class="video-section">
-        <div class="container">
-            <div class="section-title">
-                <h2>MediHealthLife Videos</h2>
-                <p>Know more about our healthcare services.</p>
-            </div>
-            <div class="video-container">
-                <video controls preload="metadata" playsinline>
-                    <source
-                        src="videos/WhatsApp%20Video%202026-11-20%20at%205.04.35%20PM.mp4"
-                        type="video/mp4">
-                    Your browser does not support video playback.
-                </video>
-            </div>
-        </div>
-    </section>
-
-    <!-- ================= PACKAGES ================= -->
-    <section id="packages" class="packages">
-        <div class="container">
-            <div class="section-title">
-                <h2>Our Health Packages</h2>
-                <p>Choose the package that best suits your healthcare needs.</p>
-            </div>
-            <div class="package-grid">
-                <div class="package-card">
-                    <img src="images/Basic%20profile.png" alt="Basic Profile">
-                    <div class="package-content">
-                        <h3>Basic Profile</h3>
-                        <p>Essential health screening package.</p>
-                        <a href="#booking" class="primary-btn">Book Now</a>
-                    </div>
-                </div>
-
-                <div class="package-card">
-                    <img src="images/Cardiac%20risk%20profile.png" alt="Cardiac Risk Profile">
-                    <div class="package-content">
-                        <h3>Cardiac Risk Profile</h3>
-                        <p>Diagnostic package for heart health risk assessment.</p>
-                        <a href="#booking" class="primary-btn">Book Now</a>
-                    </div>
-                </div>
-
-                <div class="package-card">
-                    <img src="images/female%20advanced%20profile.png" alt="Female Advanced Profile">
-                    <div class="package-content">
-                        <h3>Female Advanced Profile</h3>
-                        <p>Advanced health screening package for women.</p>
-                        <a href="#booking" class="primary-btn">Book Now</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-
-    <!-- ================= WHY CHOOSE US ================= -->
-
-    <section class="why-us">
-
-    <div class="container">
-
-    <div class="section-title">
-
-    <h2>Why Choose Medi Health?</h2>
-
-    <p>
-
-    Quality diagnostics with professional home sample collection.
-
-    </p>
-
-    </div>
-
-    <div class="why-grid">
-
-    <div class="why-card">
-
-    <i class="fa-solid fa-house-medical"></i>
-
-    <h3>Home Collection</h3>
-
-    <p>
-
-    Doorstep blood sample collection across Hyderabad.
-
-    </p>
-
-    </div>
-
-    <div class="why-card">
-
-    <i class="fa-solid fa-user-doctor"></i>
-
-    <h3>Experienced Staff</h3>
-
-    <p>
-
-    Professionally trained sample collection team.
-
-    </p>
-
-    </div>
-
-    <div class="why-card">
-
-    <i class="fa-solid fa-file-medical"></i>
-
-    <h3>Digital Reports</h3>
-
-    <p>
-
-    Reports delivered through WhatsApp and Email.
-
-    </p>
-
-    </div>
-
-    <div class="why-card">
-
-    <i class="fa-solid fa-clock"></i>
-
-    <h3>Quick Service</h3>
-
-    <p>
-
-    Easy booking and fast sample collection.
-
-    </p>
-
-    </div>
-
-    <div class="why-card">
-
-    <i class="fa-solid fa-shield-heart"></i>
-
-    <h3>Safe Collection</h3>
-
-    <p>
-
-    Strict hygiene and safety protocols.
-
-    </p>
-
-    </div>
-
-    <div class="why-card">
-
-    <i class="fa-solid fa-wallet"></i>
-
-    <h3>Affordable Packages</h3>
-
-    <p>
-
-    Comprehensive health checkups at reasonable prices.
-
-    </p>
-
-    </div>
-
-    </div>
-
-    </div>
-
-    </section>
-
-
-    <!-- ================= HOW IT WORKS ================= -->
-
-    <section class="how-it-works">
-
-    <div class="container">
-
-    <div class="section-title">
-
-    <h2>How It Works</h2>
-
-    </div>
-
-    <div class="steps">
-
-    <div class="step">
-
-    <span>1</span>
-
-    <h3>Book Your Test</h3>
-
-    <p>
-
-    Book online or call us.
-
-    </p>
-
-    </div>
-
-    <div class="step">
-
-    <span>2</span>
-
-    <h3>Home Collection</h3>
-
-    <p>
-
-    Sample collected from your doorstep.
-
-    </p>
-
-    </div>
-
-    <div class="step">
-
-    <span>3</span>
-
-    <h3>Laboratory Testing</h3>
-
-    <p>
-
-    Samples processed by trusted partner labs.
-
-    </p>
-
-    </div>
-
-    <div class="step">
-
-    <span>4</span>
-
-    <h3>Receive Reports</h3>
-
-    <p>
-
-    Digital reports sent to your phone and email.
-
-    </p>
-
-    </div>
-
-    </div>
-
-    </div>
-
-    </section>
-
-
-    <!-- ================= BOOK A TEST ================= -->
-
-    <section id="booking" class="booking">
-
-    <div class="container">
-
-    <div class="booking-wrapper">
-
-    <div class="booking-left">
-
-    <h2>Book a Blood Test</h2>
-
-    <p>
-
-    Fill in your details and our team will contact you shortly to schedule your home sample collection.
-
-    </p>
-
-    <img src="images/logo.png" alt="Medi Health">
-
-    </div>
-
-    <div class="booking-right">
-
-    <form id="bookingForm">
-
-    <input type="text" placeholder="Full Name" required>
-
-    <input type="email" placeholder="Email Address">
-
-    <input type="tel" placeholder="Mobile Number" required>
-
-    <input type="date" required>
-
-    <input type="text" placeholder="City" required>
-
-    <input type="text" placeholder="Location" required>
-
-    <select required>
-        <option value="">Select Health Package</option>
-        <option>Basic Profile</option>
-        <option>Cardiac Risk Profile</option>
-        <option>Female Advanced Profile</option>
-    </select>
-
-    <textarea rows="5"
-    placeholder="Additional Message"></textarea>
-
-    <button type="submit"
-    class="primary-btn">
-
-    Book Now
-
-    </button>
-
-    </form>
-
-    </div>
-
-    </div>
-
-    </div>
-
-    </section>
-
-
-    <!-- ================= TESTIMONIALS ================= -->
-
-    <section class="testimonials">
-
-    <div class="container">
-
-    <div class="section-title">
-
-    <h2>What Our Patients Say</h2>
-
-    <p>
-
-    Trusted by families across Hyderabad.
-
-    </p>
-
-    </div>
-
-    <div class="testimonial-grid">
-
-    <div class="testimonial-card">
-
-    <div class="stars">
-
-    ★★★★★
-
-    </div>
-
-    <p>
-
-    Excellent doorstep blood collection service. Reports were delivered quickly and the staff was very professional.
-
-    </p>
-
-    <h4>Ramesh Kumar</h4>
-
-    <span>Hyderabad</span>
-
-    </div>
-
-    <div class="testimonial-card">
-
-    <div class="stars">
-
-    ★★★★★
-
-    </div>
-
-    <p>
-
-    Affordable packages and hassle-free booking. Highly recommended.
-
-    </p>
-
-    <h4>Sneha Reddy</h4>
-
-    <span>Hyderabad</span>
-
-    </div>
-
-    <div class="testimonial-card">
-
-    <div class="stars">
-
-    ★★★★★
-
-    </div>
-
-    <p>
-
-    Very hygienic collection process. Received reports on WhatsApp the same day.
-
-    </p>
-
-    <h4>Anil Sharma</h4>
-
-    <span>Hyderabad</span>
-
-    </div>
-
-    </div>
-
-    </div>
-
-    </section>
-
-
-    <!-- ================= FAQ ================= -->
-
-    <section class="faq">
-
-    <div class="container">
-
-    <div class="section-title">
-
-    <h2>Frequently Asked Questions</h2>
-
-    </div>
-
-    <div class="faq-item">
-
-    <button class="faq-question">
-
-    Do you collect blood samples at home?
-
-    </button>
-
-    <div class="faq-answer">
-
-    Yes. We provide doorstep blood sample collection across Hyderabad.
-
-    </div>
-
-    </div>
-
-    <div class="faq-item">
-
-    <button class="faq-question">
-
-    How can I book a blood test?
-
-    </button>
-
-    <div class="faq-answer">
-
-    You can book through WhatsApp, phone call, or by filling out the booking form on this website.
-
-    </div>
-
-    </div>
-
-    <div class="faq-item">
-
-    <button class="faq-question">
-
-    How will I receive my reports?
-
-    </button>
-
-    <div class="faq-answer">
-
-    Reports are delivered digitally via WhatsApp and Email.
-
-    </div>
-
-    </div>
-
-    <div class="faq-item">
-
-    <button class="faq-question">
-
-    Do you provide full body health packages?
-
-    </button>
-
-    <div class="faq-answer">
-
-    Yes. We offer multiple preventive health packages for men, women, and senior citizens.
-
-    </div>
-
-    </div>
-
-    </div>
-
-    </section>
-
-
-    <!-- ================= CONTACT ================= -->
-
-    <section id="contact" class="contact">
-
-    <div class="container">
-
-    <div class="section-title">
-
-    <h2>Contact Us</h2>
-
-    <p>
-
-    Reach us anytime for bookings and enquiries.
-
-    </p>
-
-    </div>
-
-    <div class="contact-grid">
-
-    <div class="contact-info">
-
-    <h3>Medi Health</h3>
-
-    <p>
-
-    <i class="fa-solid fa-phone"></i>
-
-    <a href="tel:+918331961700">
-        +91 8331961700
+  
+</a>
+</p>
+  
+<p>
+  
+    <a href="https://wa.me/918331961700" target="_blank">
+      
+        <i class="fab fa-whatsapp"></i>
+      
+        Chat with us on WhatsApp
       
     </a>
-    </p>
-      
-    <p>
-      
-        <a href="https://wa.me/918331961700" target="_blank">
-          
-            <i class="fab fa-whatsapp"></i>
-          
-            Chat with us on WhatsApp
-          
-        </a>
-    </p>
-      
-    <p>
+</p>
+  
+<p>
 
-    <i class="fa-solid fa-envelope"></i>
+<i class="fa-solid fa-envelope"></i>
 
-    medihealthlife1@gmail.com
+medihealthlife1@gmail.com
 
-    </p>
+</p>
 
-    <p>
+<p>
 
-    <i class="fa-solid fa-location-dot"></i>
+<i class="fa-solid fa-location-dot"></i>
 
-    Pasunuri Nilayam,
+Pasunuri Nilayam,
 
-    Teachers Colony,
+Teachers Colony,
 
-    Meerpet Road,
+Meerpet Road,
 
-    Hyderabad,
+Hyderabad,
 
-    Telangana
+Telangana
 
-    </p>
+</p>
 
-    <a href="https://wa.me/918331961700"
-    target="_blank"
-    class="primary-btn">
+<a href="https://wa.me/918331961700"
+target="_blank"
+class="primary-btn">
 
-    Book on WhatsApp
+Book on WhatsApp
 
-    </a>
+</a>
 
-    </div>
+</div>
 
-    <div class="contact-map">
+<div class="contact-map">
 
-    <iframe
-    src="https://www.google.com/maps?q=Meerpet,Hyderabad&output=embed"
-    width="100%"
-    height="380"
-    style="border:0;border-radius:15px;"
-    loading="lazy">
+<iframe
+src="https://www.google.com/maps?q=Meerpet,Hyderabad&output=embed"
+width="100%"
+height="380"
+style="border:0;border-radius:15px;"
+loading="lazy">
 
-    </iframe>
+</iframe>
 
-    </div>
+</div>
 
-    </div>
+</div>
 
-    </div>
+</div>
 
-    </section>
+</section>
 
 
-    <!-- ================= FOOTER ================= -->
+<!-- ================= FOOTER ================= -->
 
-    <footer>
+<footer>
 
-    <div class="container">
+<div class="container">
 
-    <div class="footer-grid">
+<div class="footer-grid">
 
-    <div>
+<div>
 
-    <img src="images/logo.png"
-    alt="Medi Health"
-    style="height:70px;">
+<img src="images/logo.png"
+alt="Medi Health"
+style="height:70px;">
 
-    <p>
+<p>
 
-    Professional Blood Test at Home
-    Across Hyderabad.
+Professional Blood Test at Home
+Across Hyderabad.
 
-    </p>
+</p>
 
-    </div>
+</div>
 
-    <div>
+<div>
 
-    <h3>Quick Links</h3>
+<h3>Quick Links</h3>
 
-    <ul>
+<ul>
 
-    <li><a href="#home">Home</a></li>
+<li><a href="#home">Home</a></li>
 
-    <li><a href="#about">About</a></li>
+<li><a href="#about">About</a></li>
 
-    <li><a href="#packages">Packages</a></li>
+<li><a href="#packages">Packages</a></li>
 
-    <li><a href="#videos">Videos</a></li>
+<li><a href="#videos">Videos</a></li>
 
-    <li><a href="#booking">Book Test</a></li>
+<li><a href="#booking">Book Test</a></li>
 
-    <li><a href="#contact">Contact</a></li>
+<li><a href="#contact">Contact</a></li>
 
-    </ul>
+</ul>
 
-    </div>
+</div>
 
-    <div>
+<div>
 
-    <h3>Contact</h3>
+<h3>Contact</h3>
 
-    <p>8331961700</p>
+<p>8331961700</p>
 
-    <p>medihealthlife1@gmail.com</p>
+<p>medihealthlife1@gmail.com</p>
 
-    </div>
+</div>
 
-    </div>
+</div>
 
-    <hr>
+<hr>
 
-    <p>
+<p>
 
-    © 2026 Medi Health. All Rights Reserved.
+© 2026 Medi Health. All Rights Reserved.
 
-    </p>
+</p>
 
-    </div>
+</div>
 
-    </footer>
+</footer>
 
 
-    <!-- Floating WhatsApp -->
+<!-- Floating WhatsApp -->
 
-    <a href="https://wa.me/918331961700"
-    class="floating-whatsapp"
-    target="_blank">
+<a href="https://wa.me/918331961700"
+class="floating-whatsapp"
+target="_blank">
 
-    <i class="fa-brands fa-whatsapp"></i>
+<i class="fa-brands fa-whatsapp"></i>
 
-    </a>
+</a>
 
 
-    <!-- Back to Top -->
+<!-- Back to Top -->
 
-    <button id="topBtn">
+<button id="topBtn">
 
-    <i class="fa-solid fa-arrow-up"></i>
+<i class="fa-solid fa-arrow-up"></i>
 
-    </button>
+</button>
 
 
-    <script src="script.js"></script>
+<script src="script.js"></script>
 
-    </body>
+</body>
 
-    </html>
+</html>
