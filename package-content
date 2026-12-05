@@ -1,9 +1,14 @@
-MEDI HEALTH – TEXT-ONLY PACKAGE DETAILS
+MEDI HEALTH – PACKAGE CONTENT REFERENCE
+Website: medihealthlife.com
+Contact / WhatsApp: +91 83319 61700
 
+This file is the editable text reference for the package names, prices, test groups and search keywords shown on the website. Keep this file in the repository root, at the same level as index.html. It does not need to be linked from the website.
+
+============================================================
 1. BASIC PROFILE
 Offer price: ₹499
-Regular price shown: ₹1,500
-Total tests: 38
+Tests: 38
+Listed components:
 - Complete Blood Picture (CBP) – 19
 - Lipid Profile – 8
 - Liver Function Test (LFT) – 6
@@ -12,20 +17,21 @@ Total tests: 38
 - Uric Acid – 1
 - TSH – 1
 - Fasting Blood Sugar (FBS) – 1
+Search keywords: basic profile, routine checkup, CBP, CBC, lipid profile, cholesterol, LFT, liver, urea, creatinine, kidney, uric acid, TSH, thyroid, FBS, fasting sugar, glucose.
 
+============================================================
 2. CARDIAC RISK PROFILE
 Offer price: ₹4,499
-General price shown: ₹13,999
-16 listed test entries:
+Listed test entries:
 - Blood Picture – Peripheral Smear Examination
 - Cardiac Risk Markers (5)
 - Complete Blood Picture (CBP)
 - Copper – Serum
-- Erythrocyte Sedimentation Rate (ESR)
-- Glycosylated Hemoglobin (HbA1c)
+- ESR
+- HbA1c
 - Iron Profile
 - Lipid Profile
-- Liver Function Test (LFT)
+- LFT
 - Renal Profile (5)
 - Testosterone – Total
 - Thyroid Profile (TFT)
@@ -33,81 +39,179 @@ General price shown: ₹13,999
 - Vitamin Profile
 - Zinc, Serum
 - Glucose Fasting (F)
+Search keywords: cardiac, heart, cardiac risk, heart health, cardiovascular, cardiac markers, cholesterol, lipid profile, CBP, peripheral smear, copper, ESR, HbA1c, iron, renal, kidney, testosterone, thyroid, toxic elements, vitamins, zinc, fasting glucose.
 
+============================================================
 3. FEMALE ADVANCED PROFILE
 Offer price: ₹3,299
-General price shown: ₹12,999
-18 listed test categories:
+Listed test entries:
 - Vitamin D, 25-Hydroxy
 - Blood Picture – Peripheral Smear Examination
 - CA-125 Cancer Marker
 - Calcium
 - Complete Blood Picture (CBP)
 - Complete Urine Analysis (CUE)
-- Erythrocyte Sedimentation Rate (ESR)
+- ESR
 - Ferritin
-- Folic Acid (Vitamin B9)
-- Glucose Fasting (F)
-- Glycosylated Hemoglobin (HbA1c)
+- Folic Acid (B9)
+- Glucose Fasting
+- HbA1c
 - Iron Profile-I
 - Kidney Profile (KFT)
 - Lipid Profile
-- Liver Function Test (LFT)
+- LFT
 - Microalbumin – Random
 - Thyroid Profile-I (TFT)
 - Vitamin B12
+Search keywords: female health, women's health, women, ladies, Vitamin D, CA-125, calcium, CBP, CUE, urine, ESR, ferritin, folic acid, B9, fasting glucose, HbA1c, iron, KFT, kidney, lipid, cholesterol, LFT, liver, microalbumin, thyroid, Vitamin B12.
 
-No package images are used on the package cards or package detail pages.
-The WhatsApp booking buttons use +91 8331961700 and prefill the relevant package name.
+============================================================
+4. COMPREHENSIVE HEALTH CARE CHECK UP
+Offer price: ₹1,699
+Tests: 82
+Listed components:
+- CBC – 20
+- ESR
+- HbA1c
+- Lipid Profile
+- LFT – 8
+- KFT – 8
+- Thyroid Profile (T3, T4, TSH)
+- FBS
+- Iron Profile
+- Calcium
+- Vitamin D
+- Vitamin B12
+- Phosphorus
+- Urine Examination
+Search keywords: comprehensive health, full body checkup, 82 tests, senior citizen, CBC, ESR, HbA1c, lipid, LFT, KFT, thyroid, T3, T4, TSH, FBS, iron, calcium, Vitamin D, Vitamin B12, phosphorus, urine examination.
 
-Additional packages transcribed from newly supplied posters:
-- Comprehensive Health Care Check Up: offer ₹1,699; general price ₹7,600; poster states 82 tests. CBC 20, ESR, HbA1c, Lipid Profile, LFT 8, KFT 8, Thyroid Profile T3/T4/TSH, FBS, Iron Profile, Calcium, Vitamin D, Vitamin B12, Phosphorus (printed twice), Urine Examination.
-- Advanced Screening Profile: offer ₹1,199; general price ₹4,899; poster states 72 tests. Complete Blood Picture 19, HbA1c 3, Lipid Profile 8, LFT 8, KFT 8, Thyroid Profile 3, Fasting Blood Sugar 1, Complete Urine Examination 17, Iron Profile 3, Calcium 1.
-Counts and spellings are transcribed from the posters; confirm any discrepancies before publishing.
+============================================================
+5. ADVANCED SCREENING PROFILE
+Offer price: ₹1,199
+Tests: 72
+Listed components:
+- Complete Blood Picture (19)
+- HbA1c (3)
+- Lipid Profile (8)
+- LFT (8)
+- KFT (8)
+- Thyroid Profile (3)
+- Fasting Blood Sugar (1)
+- Complete Urine Examination (17)
+- Iron Profile (3)
+- Calcium (1)
+Search keywords: advanced screening, 72 tests, preventive screening, CBP, CBC, HbA1c, lipid, cholesterol, LFT, liver, KFT, kidney, thyroid, fasting sugar, FBS, urine examination, iron profile, calcium.
 
+============================================================
 6. MEN'S HEALTH CHECKUP
 Offer price: ₹3,499
-General price shown: ₹13,999
-Total tests advertised: 92
-Tests/categories printed on the poster:
+Tests: 92
+Listed components:
 - Kidney Function
 - Calcium
 - Vitamin D
-- Iron Profile
+- Iron
 - Thyroid Function
 - Lipid Profile
-- Vitamin B12
 - CEA – Tumor Marker
-- CEA – Hormone Level (wording as printed on poster)
-- Testosterone – Hormone Level
-- Complete Urine Examination
-- HbA1c Test
+- CEA – Hormone Level (as printed on supplied poster)
+- Testosterone
+- HbA1c
 - Fasting Blood Sugar
-- PSA Test
+- Complete Urine Examination
+- PSA
+- Vitamin B12
+Search keywords: men's health, men, male health, 92 tests, PSA, prostate, kidney, calcium, Vitamin D, iron, thyroid, lipid, cholesterol, CEA, testosterone, HbA1c, fasting sugar, urine, Vitamin B12.
 
-Search keywords: men's health, men health checkup, male health, prostate, PSA, testosterone, male hormone, kidney, calcium, vitamin D, iron, thyroid, lipid profile, cholesterol, vitamin B12, CEA, tumor marker, HbA1c, diabetes, fasting sugar, urine examination, 92 tests.
-
+============================================================
 7. ARTHRITIS IMMUNO FULL BODY CHECK UP
 Offer price: ₹2,999
-General price shown: ₹12,999
-Total tests advertised: 90
-Tests/categories printed on the poster:
+Tests: 90
+Listed components:
 - Thyroid Profile
 - Testosterone – Total
 - Vitamin D
-- Complete Blood Picture (CBP)
+- CBP
 - Erythrocyte Sedimentation Rate (ESR)
 - Calcium – Serum
 - Complete Urine Analysis (CUE)
-- Fasting Blood Sugar (FBS)
+- FBS
 - Urine Microalbumin/Creatinine Ratio
 - HbA1c
 - Kidney Profile (KFT)
 - Liver Function Test (LFT)
 - Vitamin B12
 - PSA
+Search keywords: arthritis, immuno, joint pain, joint health, inflammation, 90 tests, thyroid, testosterone, Vitamin D, CBP, ESR, calcium, CUE, urine, FBS, microalbumin, creatinine ratio, HbA1c, KFT, kidney, LFT, liver, Vitamin B12, PSA.
 
-Search keywords: arthritis, arthritis checkup, arthritis immuno, joint pain, joint health, inflammation, thyroid, testosterone, vitamin D, CBP, CBC, ESR, calcium, CUE, urine analysis, FBS, microalbumin, creatinine ratio, HbA1c, diabetes, KFT, kidney, LFT, liver, vitamin B12, PSA, 90 tests.
+============================================================
+8. WOMEN'S HAIR FALL TEST
+Offer price: ₹3,399
+General price : ₹6,999
+Listed tests:
+- Thyroid Profile
+- Vitamin D
+- Vitamin B12
+- Iron Profile
+- Ferritin
+- Estradiol (E2)
+- CBP
+Search keywords: women's hair fall, hair loss, hair thinning, hair health, thyroid, TSH, Vitamin D, Vitamin B12, iron profile, ferritin, Estradiol, E2, CBP, female health.
 
-The two latest package totals (92 and 90 tests) and wording are transcribed from the supplied posters. The posters do not provide individual counts for each listed category. The Men's poster uses the wording “CEA (Hormone Level)”; confirm this wording with the diagnostic lab before publishing or interpreting it.
+============================================================
+9. BASIC HEALTH SCREEN CHECK UP
+Offer price: ₹699
+General price : ₹2,600
+Total stated on poster: 52 tests
+Test groups named on poster:
+- CBP
+- Lipid Profile
+- Liver Function Test
+- Fasting Sugar
+- Creatinine
+- Urea
+- Uric Acid
+- TSH
+- Complete Urine Examination (CUE)
+Search keywords: basic health screen, basic health checkup, 52 tests, CBP, CBC, lipid, cholesterol, liver function, LFT, fasting sugar, FBS, glucose, creatinine, kidney, urea, uric acid, TSH, thyroid, CUE, urine examination.
+Note: The poster states 52 tests but displays these test groups rather than a complete analyte-wise list.
 
+============================================================
+10. SENIOR CITIZEN HEALTH CHECKUP
+Offer price: ₹4,999
+General price : ₹15,999
+Total stated on poster: 88 tests
+Test names/groups displayed on poster:
+- CBP
+- ESR
+- FBS
+- HbA1c
+- Lipid Profile
+- LFT
+- Calcium
+- Thyroid Profile
+- Iron Profile
+- Kidney (KFT)
+- Vitamin B12
+- Folic Acid
+- Vitamin D (D2 & D3)
+- Testosterone – Total
+- Homocysteine
+- Lipoprotein A
+- PSA
+- CRP
+- Lipase
+- Amylase
+- Phosphorus
+- Urine Creatinine Ratio
+- Urine Microalbumin
+- CUE
+Search keywords: senior citizen, senior health, elderly, 88 tests, CBP, ESR, FBS, HbA1c, lipid, cholesterol, LFT, calcium, thyroid, iron, KFT, kidney, Vitamin B12, folic acid, Vitamin D, testosterone, homocysteine, lipoprotein A, PSA, CRP, lipase, amylase, phosphorus, urine creatinine ratio, microalbumin, CUE.
+Note: The poster states 88 tests but displays these test names/groups rather than a complete analyte-wise list.
+
+============================================================
+IMPORTANT
+- Prices and test names above are transcribed from the package posters and existing homepage content supplied for this update.
+- For packages where the poster shows only grouped tests, the full individual analyte list is not inferred here.
+- Please verify current prices, availability, and complete test inclusions with Medi Health before publishing or accepting bookings.
