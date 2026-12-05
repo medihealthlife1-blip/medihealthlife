@@ -217,6 +217,33 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
 @media(max-width:600px){.medi-search-suggestions{max-height:260px}}
 </style>
 
+
+<style>
+/* High-visibility search suggestions: rendered above page layers */
+#mediSearchSuggestions.medi-search-suggestions{
+ position:fixed!important;display:block;background:#ffffff!important;color:#123b66!important;
+ border:2px solid #ffad18!important;border-radius:14px!important;
+ box-shadow:0 14px 34px rgba(5,35,68,.28)!important;padding:8px!important;
+ max-height:360px!important;overflow-y:auto!important;z-index:2147483000!important;
+ min-width:280px!important;box-sizing:border-box!important;
+}
+#mediSearchSuggestions[hidden]{display:none!important}
+#mediSearchSuggestions .medi-suggestion{
+ display:flex!important;width:100%!important;min-height:58px!important;box-sizing:border-box!important;
+ flex-direction:column!important;align-items:flex-start!important;justify-content:center!important;
+ gap:4px!important;padding:10px 13px!important;margin:2px 0!important;
+ border:0!important;border-bottom:1px solid #e4edf6!important;border-radius:9px!important;
+ background:#fff!important;color:#123b66!important;text-align:left!important;
+ white-space:normal!important;opacity:1!important;visibility:visible!important;
+ font-family:Arial,sans-serif!important;line-height:1.35!important;cursor:pointer!important;
+}
+#mediSearchSuggestions .medi-suggestion:hover,#mediSearchSuggestions .medi-suggestion:focus{
+ background:#fff4c2!important;outline:2px solid #ffad18!important;
+}
+#mediSearchSuggestions .medi-suggestion span{display:block!important;color:#123b66!important;font-size:15px!important;font-weight:700!important;line-height:1.35!important}
+#mediSearchSuggestions .medi-suggestion small{display:block!important;color:#435a70!important;font-size:12px!important;font-weight:500!important;line-height:1.35!important}
+</style>
+
 </head>
 
 <body>
@@ -1218,6 +1245,10 @@ target="_blank">
   const clear=document.getElementById('clearMediSearch');
   const locationBox=document.getElementById('mediLocationResult');
   const suggestions=document.getElementById('mediSearchSuggestions');
+  document.body.appendChild(suggestions);
+  function placeSuggestions(){const r=input.getBoundingClientRect();suggestions.style.left=Math.max(8,Math.min(r.left,window.innerWidth-300))+'px';suggestions.style.top=(r.bottom+8)+'px';suggestions.style.width=Math.max(280,r.width)+'px';suggestions.style.maxWidth='calc(100vw - 16px)';}
+  window.addEventListener('resize',()=>{if(!suggestions.hidden)placeSuggestions();});
+  window.addEventListener('scroll',()=>{if(!suggestions.hidden)placeSuggestions();},{passive:true});
   const addressTerms=['ngos colony','b-725','ranga reddy','500070','telangana','address','location','bus stop'];
   const aliases={
     'sugar':['glucose','fbs','fasting blood sugar','hba1c','diabetes'],
@@ -1321,6 +1352,7 @@ target="_blank">
     });
     if(addressMatch){const b=document.createElement('button');b.type='button';b.className='medi-suggestion';b.setAttribute('role','option');b.innerHTML='<span>Our address</span><small>NGOs Colony Bus Stop · PIN 500070</small>';b.addEventListener('click',()=>{hideSuggestions();document.getElementById('contact').scrollIntoView({behavior:'smooth'});});suggestions.appendChild(b);}
     suggestions.hidden=suggestions.children.length===0;
+    if(!suggestions.hidden)placeSuggestions();
   }
   input.addEventListener('input',runSearch);
   input.addEventListener('focus',()=>{if(input.value.trim())runSearch();});
