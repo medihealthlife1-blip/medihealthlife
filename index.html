@@ -639,6 +639,35 @@ Book Your Test
                     <a href="arthritis-immuno-checkup.html" class="primary-btn">View Tests & Book</a>
                 </div>
             </div>
+
+            <div class="package-card text-only-package-card" data-search="women hair fall hair loss female hair thinning hair health hair shedding women's hair fall test women hair profile thyroid profile tsh tft vitamin d vitamin d3 vitamin b12 cobalamin iron profile ferritin estradiol oestradiol estrogen oestrogen e2 cbp cbc complete blood picture complete blood count blood test 3399 6999">
+                <img class="package-ad-image" src="images/women-hair-fall-test.png" alt="Women's Hair Fall Test advertisement">
+                <div class="package-content">
+                    <h3>Women's Hair Fall Test</h3>
+                    <p class="package-price">₹3,399</p>
+                    <p>7 listed tests: Thyroid Profile, Vitamin D, Vitamin B12, Iron Profile, Ferritin, Estradiol (E2) and CBP.</p>
+                    <a href="womens-hair-fall-test.html" class="primary-btn">View Tests &amp; Book</a>
+                </div>
+            </div>
+            <div class="package-card text-only-package-card" data-search="basic health screen checkup basic health screening 52 tests blood test cbp cbc complete blood picture complete blood count lipid profile cholesterol liver function test lft fasting sugar fasting blood sugar fbs glucose creatinine kidney urea uric acid tsh thyroid complete urine examination cue urine test 699 2600">
+                <img class="package-ad-image" src="images/basic-health-screen-checkup.png" alt="Basic Health Screen Check Up advertisement">
+                <div class="package-content">
+                    <h3>Basic Health Screen Check Up</h3>
+                    <p class="package-price">₹699</p>
+                    <p>52 tests. The poster highlights CBP, Lipid Profile, Liver Function Test, Fasting Sugar, Creatinine, Urea, Uric Acid, TSH and CUE.</p>
+                    <a href="basic-health-screen-checkup.html" class="primary-btn">View Tests &amp; Book</a>
+                </div>
+            </div>
+            <div class="package-card text-only-package-card" data-search="senior citizen health checkup senior citizens elderly elder old age 88 tests comprehensive health screening cbp cbc complete blood picture esr fbs fasting blood sugar glucose hba1c diabetes lipid profile cholesterol lft liver function calcium thyroid profile tsh t3 t4 iron profile kidney kft renal vitamin b12 folic acid folate vitamin d d2 d3 testosterone homocysteine lipoprotein a lpa psa prostate crp c reactive protein lipase amylase phosphorus phosphate urine creatinine ratio microalbumin cue complete urine examination 4999 15999">
+                <img class="package-ad-image" src="images/senior-citizen-health-checkup.png" alt="Senior Citizen Health Checkup advertisement">
+                <div class="package-content">
+                    <h3>Senior Citizen Health Checkup</h3>
+                    <p class="package-price">₹4,999</p>
+                    <p>88 tests. Includes CBP, ESR, FBS, HbA1c, Lipid Profile, LFT, Calcium, Thyroid, Iron, KFT, Vitamins, PSA, CRP and urine tests.</p>
+                    <a href="senior-citizen-health-checkup.html" class="primary-btn">View Tests &amp; Book</a>
+                </div>
+            </div>
+
         </div>
     </div>
 </section>
@@ -899,6 +928,9 @@ Fill in your details and our team will contact you shortly to schedule your home
     <option>Advanced Screening Profile</option>
     <option>Men's Health Checkup</option>
     <option>Arthritis Immuno Full Body Check Up</option>
+    <option>Women's Hair Fall Test</option>
+    <option>Basic Health Screen Check Up</option>
+    <option>Senior Citizen Health Checkup</option>
 </select>
 
 <textarea rows="5"
@@ -1383,7 +1415,19 @@ target="_blank">
     '90':['arthritis immuno','90 tests'],
     '92':['mens health','92 tests'],
     'mens health':['male health','prostate','testosterone'],
-    'arthritis immuno':['joint pain','inflammation','90 tests']
+    'arthritis immuno':['joint pain','inflammation','90 tests'],
+    'hair':['hair fall','hair loss','women hair fall'],
+    'hairfall':['hair fall','hair loss','women hair fall'],
+    'hair loss':['hair fall','hair health','ferritin','iron profile'],
+    'hair fall':['hair loss','women hair fall','thyroid','vitamin d'],
+    'ferritin':['iron stores','iron profile','hair fall'],
+    'estradiol':['e2','oestrogen','estrogen','women hair fall'],
+    'e2':['estradiol','women hair fall'],
+    'senior citizen':['elderly','old age','88 tests'],
+    'old age':['senior citizen','elderly','88 tests'],
+    '88':['senior citizen','88 tests'],
+    '52':['basic health screen','52 tests'],
+    'basic health screen':['basic health checkup','52 tests','basic screening']
   };
   function norm(x){return (x||'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();}
   function levenshtein(a,b){
