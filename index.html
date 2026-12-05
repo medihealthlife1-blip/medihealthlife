@@ -249,6 +249,95 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
 #mediSearchSuggestions .medi-suggestion small{display:block!important;color:#435a70!important;font-size:12px!important;font-weight:500!important;line-height:1.35!important}
 </style>
 
+
+
+<style>
+/* ==========================================================
+   MEDI HEALTH — MOBILE RESPONSIVE LAYOUT FIX
+   Desktop styles remain unchanged; these rules apply to tablets
+   and phones only.
+   ========================================================== */
+*, *::before, *::after { box-sizing: border-box; }
+html { width: 100%; max-width: 100%; overflow-x: clip; }
+body { width: 100%; max-width: 100%; overflow-x: clip; }
+img, video, iframe { max-width: 100%; }
+
+@media (min-width: 601px) and (max-width: 900px) {
+  .header .header-container { flex-wrap: wrap; justify-content: center; gap: 12px; }
+  .header .navbar { display:flex; flex-wrap:wrap; justify-content:center; gap:12px 18px; }
+  .header .medi-search-wrap.header-search { flex: 1 1 100%; width:100%; max-width:560px; order:5; margin:6px auto 0; }
+  .hero-content, .about-grid, .booking-wrapper, .contact-grid { grid-template-columns:1fr; }
+  .package-grid, .text-only-package-grid { grid-template-columns:repeat(2,minmax(0,1fr)) !important; }
+}
+
+@media (max-width: 600px) {
+  html, body { overflow-x:hidden !important; }
+  .container { width:100% !important; max-width:100% !important; padding-left:16px !important; padding-right:16px !important; margin-left:auto !important; margin-right:auto !important; }
+  section { padding-top:38px !important; padding-bottom:38px !important; }
+  .section-title { margin-bottom:22px !important; padding-left:4px; padding-right:4px; }
+  .section-title h2 { font-size:25px !important; line-height:1.25 !important; }
+  .section-title p { font-size:14px !important; line-height:1.55 !important; }
+
+  /* Header: compact stacked layout; all navigation remains visible */
+  .header { position:relative !important; top:auto !important; z-index:1000; width:100%; }
+  .header .header-container { display:flex !important; flex-direction:column !important; align-items:stretch !important; justify-content:center !important; gap:10px !important; padding-top:10px !important; padding-bottom:12px !important; }
+  .header .logo { display:flex !important; justify-content:center !important; width:100% !important; margin:0 auto !important; }
+  .header .logo img { display:block !important; width:auto !important; max-width:165px !important; height:auto !important; max-height:58px !important; object-fit:contain !important; }
+  .header .navbar { display:grid !important; grid-template-columns:repeat(3,minmax(0,1fr)) !important; width:100% !important; gap:5px !important; margin:0 !important; padding:0 !important; text-align:center !important; }
+  .header .navbar a { display:flex !important; justify-content:center !important; align-items:center !important; min-height:36px !important; padding:7px 3px !important; margin:0 !important; font-size:12px !important; line-height:1.2 !important; white-space:normal !important; }
+  .header .header-buttons { display:grid !important; grid-template-columns:1fr 1fr !important; gap:8px !important; width:100% !important; margin:0 !important; }
+  .header .header-buttons a { display:flex !important; justify-content:center !important; align-items:center !important; min-height:42px !important; padding:9px 6px !important; margin:0 !important; font-size:12px !important; white-space:nowrap !important; }
+  .header .medi-search-wrap.header-search { display:flex !important; flex:0 0 auto !important; width:100% !important; max-width:100% !important; min-width:0 !important; margin:0 !important; order:5 !important; padding:5px 10px !important; }
+  .header .medi-search-wrap.header-search input { min-width:0 !important; width:100% !important; font-size:16px !important; }
+  #mediSearchSuggestions.medi-search-suggestions { min-width:0 !important; max-width:calc(100vw - 24px) !important; max-height:55vh !important; }
+
+  /* Hero and content sections */
+  .hero, .hero-overlay { width:100% !important; min-height:0 !important; }
+  .hero-content { display:grid !important; grid-template-columns:1fr !important; gap:22px !important; padding-top:28px !important; padding-bottom:30px !important; }
+  .hero-left, .hero-right { width:100% !important; min-width:0 !important; text-align:center !important; }
+  .hero-left h1 { font-size:30px !important; line-height:1.18 !important; margin:12px 0 !important; }
+  .hero-left p { font-size:14px !important; line-height:1.6 !important; }
+  .hero-buttons { display:flex !important; flex-wrap:wrap !important; justify-content:center !important; gap:10px !important; }
+  .hero-buttons a { min-height:44px !important; padding:11px 16px !important; }
+  .hero-features { display:grid !important; grid-template-columns:1fr !important; gap:8px !important; }
+  .hero-visual { width:100% !important; max-width:420px !important; margin:0 auto !important; }
+  .hero-static { display:block !important; width:100% !important; height:auto !important; object-fit:contain !important; }
+  .hero-bike { max-width:38% !important; height:auto !important; }
+
+  .about-grid, .booking-wrapper, .contact-grid { display:grid !important; grid-template-columns:1fr !important; gap:22px !important; }
+  .about-image, .about-content, .booking-left, .booking-right, .contact-info, .contact-map { width:100% !important; min-width:0 !important; }
+  .about-image img { width:100% !important; height:auto !important; min-height:0 !important; max-height:320px !important; object-fit:contain !important; }
+  .stats-grid, .why-grid, .steps { display:grid !important; grid-template-columns:repeat(2,minmax(0,1fr)) !important; gap:12px !important; }
+  .stat-card, .why-card, .step { min-width:0 !important; padding:14px 10px !important; }
+
+  /* Package cards: one clear card per row */
+  .package-grid, .text-only-package-grid { display:grid !important; grid-template-columns:minmax(0,1fr) !important; width:100% !important; max-width:100% !important; gap:18px !important; margin-top:22px !important; }
+  .package-card, .text-only-package-card { width:100% !important; min-width:0 !important; margin:0 !important; }
+  .package-ad-image, .package-card img { display:block !important; width:100% !important; height:auto !important; max-height:360px !important; min-height:0 !important; padding:8px !important; object-fit:contain !important; }
+  .package-content, .text-only-package-card .package-content { padding:17px !important; }
+  .text-only-package-card h3, .package-card h3 { font-size:19px !important; line-height:1.35 !important; }
+  .text-only-package-card .package-price, .package-price { font-size:25px !important; }
+  .package-content p { font-size:14px !important; line-height:1.55 !important; }
+  .package-content .primary-btn { display:inline-flex !important; justify-content:center !important; align-items:center !important; min-height:44px !important; max-width:100% !important; padding:11px 18px !important; }
+
+  /* Search, video, forms, maps and footer */
+  .medi-search-status { font-size:13px !important; line-height:1.45 !important; padding:0 8px !important; }
+  .video-container { width:100% !important; margin:18px auto 0 !important; border-radius:12px !important; }
+  .video-container video { width:100% !important; height:auto !important; }
+  #bookingForm { width:100% !important; }
+  #bookingForm input, #bookingForm select, #bookingForm textarea { display:block !important; width:100% !important; max-width:100% !important; min-width:0 !important; min-height:44px !important; margin-bottom:12px !important; font-size:16px !important; }
+  #bookingForm button { min-height:46px !important; width:100% !important; }
+  .contact-map iframe { width:100% !important; height:280px !important; }
+  .footer-grid { display:grid !important; grid-template-columns:1fr !important; gap:20px !important; text-align:center !important; }
+  .footer-grid img { max-width:160px !important; height:auto !important; }
+  footer p, footer a { overflow-wrap:anywhere !important; }
+
+  /* Floating contact actions stay inside the screen and do not overlap */
+  #floating-call { right:14px !important; bottom:88px !important; width:48px !important; height:48px !important; font-size:20px !important; }
+  .floating-whatsapp { right:14px !important; bottom:24px !important; width:48px !important; height:48px !important; font-size:22px !important; }
+}
+</style>
+
 </head>
 
 <body>
