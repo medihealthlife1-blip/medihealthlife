@@ -603,6 +603,24 @@ Book Your Test
                     <a href="female-advanced-profile.html" class="primary-btn">View Tests & Book</a>
                 </div>
             </div>
+            <div class="package-card text-only-package-card" data-search="comprehensive health care comprehensive healthcare comprehensive health care check up comprehensive health checkup full body checkup full body health checkup 82 tests eighty two tests senior citizen senior citizens elderly elder care family health complete health screening preventive health checkup annual health checkup general health checkup blood test package complete blood count cbc cbp complete blood picture blood count haemogram hemogram esr erythrocyte sedimentation rate hba1c hb a1c a1c glycated haemoglobin glycated hemoglobin diabetes sugar glucose fasting blood sugar fbs lipid profile cholesterol hdl ldl triglycerides liver function lft sgpt sgot kidney function kft renal urea creatinine thyroid profile thyroid t3 t4 tsh iron profile iron calcium vitamin d vitamin d3 vitamin b12 b12 cobalamin phosphorus phosphate urine examination urine test urinalysis 1699 7600">
+                <img class="package-ad-image" src="images/comprehensive-health-care.webp" alt="Comprehensive Health Care Check Up advertisement – 82 tests">
+                <div class="package-content">
+                    <h3>Comprehensive Health Care Check Up</h3>
+                    <p class="package-price">₹1,699</p>
+                    <p>82 tests. Includes CBC (20), ESR, HbA1c, Lipid Profile, LFT (8), KFT (8), Thyroid Profile (T3, T4, TSH), FBS, Iron Profile, Calcium, Vitamins D and B12, Phosphorus and Urine Examination.</p>
+                    <a href="comprehensive-health-care.html" class="primary-btn">View Tests & Book</a>
+                </div>
+            </div>
+            <div class="package-card text-only-package-card" data-search="advanced screening profile advanced screening health screening preventive screening 72 tests seventy two tests complete blood picture cbp cbc complete blood count blood count haemogram hemogram hba1c hb a1c a1c glycated haemoglobin glycated hemoglobin diabetes sugar glucose blood sugar lipid profile cholesterol hdl ldl triglycerides liver function lft sgpt sgot kidney function kft renal urea creatinine thyroid profile thyroid t3 t4 tsh fasting blood sugar fbs glucose complete urine examination urine test urinalysis cue urine routine iron profile iron ferritin calcium 1199 4899">
+                <img class="package-ad-image" src="images/advanced-screening-profile.webp" alt="Advanced Screening Profile advertisement – 72 tests">
+                <div class="package-content">
+                    <h3>Advanced Screening Profile</h3>
+                    <p class="package-price">₹1,199</p>
+                    <p>72 tests. Includes Complete Blood Picture (19), HbA1c (3), Lipid Profile (8), LFT (8), KFT (8), Thyroid Profile (3), Fasting Blood Sugar (1), Complete Urine Examination (17), Iron Profile (3) and Calcium (1).</p>
+                    <a href="advanced-screening-profile.html" class="primary-btn">View Tests & Book</a>
+                </div>
+            </div>
         </div>
     </div>
 </section>
@@ -859,6 +877,8 @@ Fill in your details and our team will contact you shortly to schedule your home
     <option>Basic Profile</option>
     <option>Cardiac Risk Profile</option>
     <option>Female Advanced Profile</option>
+    <option>Comprehensive Health Care Check Up</option>
+    <option>Advanced Screening Profile</option>
 </select>
 
 <textarea rows="5"
@@ -1305,7 +1325,27 @@ target="_blank">
     'zinc':['zinc serum'],
     'copper':['copper serum'],
     'blood test':['blood tests','diagnostic test','health screening'],
-    'checkup':['health checkup','health screening','routine checkup']
+    'checkup':['health checkup','health screening','routine checkup'],
+    'comprehensive':['full body','complete health','82 tests','comprehensive health care'],
+    'full body':['comprehensive','complete health checkup','82 tests'],
+    'senior':['elderly','comprehensive health care','full body'],
+    'elderly':['senior','comprehensive health care','full body'],
+    'advanced screening':['72 tests','screening profile','advanced profile'],
+    'screening':['advanced screening','preventive checkup','health checkup'],
+    'phosphorus':['phosphate','comprehensive health care'],
+    'phosphate':['phosphorus','comprehensive health care'],
+    't3':['thyroid profile','comprehensive health care','advanced screening'],
+    't4':['thyroid profile','comprehensive health care','advanced screening'],
+    'urinalysis':['urine examination','complete urine examination','urine test'],
+    'urine examination':['urinalysis','complete urine examination','cue'],
+    'complete urine examination':['urinalysis','urine test','cue'],
+    'haemogram':['cbc','cbp','complete blood picture'],
+    'hemogram':['cbc','cbp','complete blood picture'],
+    'iron profile':['iron','ferritin','advanced screening'],
+    'calcium':['comprehensive health care','advanced screening'],
+    'comprehensive health care':['full body','82 tests','senior citizen'],
+    '82':['comprehensive health care','82 tests'],
+    '72':['advanced screening','72 tests']
   };
   function norm(x){return (x||'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();}
   function levenshtein(a,b){
