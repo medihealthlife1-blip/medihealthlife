@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Basic Health Screen Check Up | Medi Health</title>
+  <meta name="description" content="Basic Health Screen Check Up at Medi Health. Doorstep diagnostic booking.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: Poppins, sans-serif; background:#f5faff; color:#18365b; }
+    .detail-wrap { max-width:900px; margin:55px auto; padding:0 18px; }
+    .detail-card { background:#fff; border-radius:18px; padding:clamp(22px,5vw,42px); box-shadow:0 8px 28px rgba(20,55,90,.10); }
+    .detail-card h1 { margin-top:0; line-height:1.25; }
+    .price { font-size:34px; font-weight:800; color:#07894b; margin:12px 0 2px; }
+    .general { color:#718096; text-decoration:line-through; margin-top:0; }
+    .test-list { columns:2; column-gap:38px; padding-left:24px; line-height:1.9; }
+    .test-list li { break-inside:avoid; }
+    .note { background:#fff8e6; border-left:4px solid #e5a000; padding:14px 16px; border-radius:8px; line-height:1.65; }
+    .actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:25px; }
+    .actions a { display:inline-block; padding:12px 20px; border-radius:28px; text-decoration:none; font-weight:700; }
+    .book { background:#087bdc; color:#fff; } .call { background:#123b66; color:#fff; }
+    @media(max-width:600px) { .test-list { columns:1; } }
+  </style>
+</head>
+<body>
+  <main class="detail-wrap">
+    <article class="detail-card">
+      <p><a href="index.html#packages">← Back to all packages</a></p>
+      <h1>Basic Health Screen Check Up</h1>
+      <p>A basic health screening package. The poster states 52 tests and highlights the following test groups.</p>
+      <div class="price">₹699</div>
+      <p class="general">General price: ₹2,600</p>
+      <h2>Tests included (52 tests)</h2>
+      <ul class="test-list">
+          <li>CBP</li>
+          <li>Lipid Profile</li>
+          <li>Liver Function Test</li>
+          <li>Fasting Sugar</li>
+          <li>Creatinine</li>
+          <li>Urea</li>
+          <li>Uric Acid</li>
+          <li>TSH</li>
+          <li>Complete Urine Examination (CUE)</li>
+      </ul>
+      <p class="note">The poster displays 52 total tests but names these 9 test groups. The complete analyte-wise list is not shown on the poster; please confirm the full list with Medi Health.</p>
+      <div class="actions">
+        <a class="book" href="https://wa.me/918331961700?text=Hello%20Medi%20Health%2C%20I%20would%20like%20to%20book%20the%20Basic%20Health%20Screen%20Check%20Up%20package%20%28%E2%82%B9699%29.%20Please%20share%20availability%20and%20details." target="_blank" rel="noopener">Book on WhatsApp</a>
+        <a class="call" href="tel:+918331961700">Call +91 83319 61700</a>
+      </div>
+    </article>
+  </main>
+</body>
+</html>
