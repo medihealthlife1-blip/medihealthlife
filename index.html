@@ -393,6 +393,68 @@ html { scroll-padding-top: 115px; }
 }
 </style>
 
+
+<style id="medihealth-mobile-speed-fix">
+html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+#packages { scroll-margin-top: 84px; }
+@media (max-width: 600px) {
+  .video-section {
+    padding: 22px 0 12px !important;
+    margin: 0 !important;
+  }
+  .video-section .section-title {
+    margin-bottom: 12px !important;
+  }
+  .video-container {
+    width: calc(100% - 28px) !important;
+    margin: 12px auto 0 !important;
+  }
+  #packages {
+    display: block !important;
+    padding: 22px 0 36px !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    height: auto !important;
+  }
+  #packages > .container {
+    width: calc(100% - 28px) !important;
+    max-width: none !important;
+    margin: 0 auto !important;
+  }
+  #packages .section-title {
+    margin: 0 0 12px !important;
+  }
+  #packages .package-grid,
+  #packages .text-only-package-grid {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    width: 100% !important;
+    max-width: none !important;
+    gap: 16px !important;
+    margin: 16px auto 0 !important;
+  }
+  #packages .package-card,
+  #packages .text-only-package-card {
+    width: 100% !important;
+    min-width: 0 !important;
+    height: auto !important;
+  }
+  #packages .package-card img,
+  #packages .package-ad-image {
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+    max-height: 270px !important;
+    min-height: 0 !important;
+    aspect-ratio: 4 / 3;
+    object-fit: contain !important;
+    padding: 6px !important;
+    background: #fff !important;
+  }
+  #packages .package-content { padding: 15px !important; }
+}
+</style>
+
 </head>
 
 <body>
@@ -701,7 +763,7 @@ Book Your Test
             <p>Know more about our healthcare services.</p>
         </div>
         <div class="video-container">
-            <video controls preload="metadata" playsinline>
+            <video controls preload="none" playsinline>
                 <source
                     src="videos/WhatsApp%20Video%202026-11-20%20at%205.04.35%20PM.mp4"
                     type="video/mp4">
@@ -718,11 +780,11 @@ Book Your Test
   <div id="mediLocationResult" class="medi-location-result" hidden><strong>Our address</strong><br>NGOs Colony Bus Stop, Plot No. B-725, Ranga Reddy District, Telangana – 500070 <a href="#contact">View contact details</a></div>
   <div class="package-grid text-only-package-grid">
 <article class="package-card text-only-package-card" data-search="basic profile routine health checkup cbc cbp lipid cholesterol lft liver urea creatinine kidney uric acid tsh thyroid fasting blood sugar fbs glucose diabetes">
-      <img class="package-ad-image" src="images/basic-profile.webp" alt="Basic Profile package poster" loading="lazy" decoding="async">
+      <img class="package-ad-image" src="images/basic-profile.webp" alt="Basic Profile package poster" loading="eager" fetchpriority="high" decoding="async">
       <div class="package-content"><h3>Basic Profile</h3><p class="package-price">₹499</p><p>38 tests: CBP (19), Lipid Profile (8), LFT (6), Urea, Creatinine, Uric Acid, TSH and FBS.</p><a href="basic-profile.html" class="primary-btn">View Tests &amp; Book</a></div>
     </article>
 <article class="package-card text-only-package-card" data-search="basic health screen screening 52 tests cbp cbc lipid profile cholesterol lft liver fasting sugar fbs creatinine urea uric acid tsh thyroid cue urine examination urinalysis">
-      <img class="package-ad-image" src="images/basic-screening.webp" alt="Basic Health Screen Check Up package poster" loading="lazy" decoding="async">
+      <img class="package-ad-image" src="images/basic-screening.webp" alt="Basic Health Screen Check Up package poster" loading="eager" fetchpriority="high" decoding="async">
       <div class="package-content"><h3>Basic Health Screen Check Up</h3><p class="package-price">₹699</p><p>52 tests. Poster lists CBP, Lipid Profile, Liver Function Test, Fasting Sugar, Creatinine, Urea, Uric Acid, TSH and Complete Urine Examination (CUE).</p><a href="basic-health-screen-checkup.html" class="primary-btn">View Tests &amp; Book</a></div>
     </article>
 <article class="package-card text-only-package-card" data-search="advanced screening profile 72 tests cbp cbc hba1c diabetes lipid cholesterol lft liver kft kidney thyroid tsh t3 t4 fbs urine examination iron profile calcium">
