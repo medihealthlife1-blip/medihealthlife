@@ -1484,6 +1484,21 @@ target="_blank">
 })();
 </script>
 
+<script>
+// Display all health package cards from the lowest price to the highest price.
+(function(){
+  const grid = document.querySelector('.text-only-package-grid');
+  if (!grid) return;
+  const cards = Array.from(grid.querySelectorAll('.text-only-package-card'));
+  cards.sort((a, b) => {
+    const priceA = Number((a.querySelector('.package-price')?.textContent || '').replace(/[^0-9.]/g, '')) || 0;
+    const priceB = Number((b.querySelector('.package-price')?.textContent || '').replace(/[^0-9.]/g, '')) || 0;
+    return priceA - priceB;
+  });
+  cards.forEach(card => grid.appendChild(card));
+})();
+</script>
+
 <script src="script.js"></script>
 
 </body>
