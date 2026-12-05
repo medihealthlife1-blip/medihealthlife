@@ -19,6 +19,23 @@ content="Medi Health">
 
 <link rel="stylesheet" href="style.css">
 
+<style>
+/* MediHealthLife additions */
+.call-btn { white-space: nowrap; }
+.video-section { padding: 70px 0; background: #f5faff; }
+.video-container {
+    width: 100%;
+    max-width: 850px;
+    margin: 30px auto 0;
+    overflow: hidden;
+    border-radius: 15px;
+    background: #000;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+.video-container video { display: block; width: 100%; height: auto; }
+</style>
+
+
 <link rel="preconnect"
 href="https://fonts.googleapis.com">
 
@@ -57,6 +74,8 @@ alt="Medi Health">
 
 <a href="#packages">Packages</a>
 
+<a href="#videos">Videos</a>
+
 <a href="#booking">Book Test</a>
 
 <a href="#contact">Contact</a>
@@ -70,7 +89,7 @@ class="call-btn">
 
 <i class="fa-solid fa-phone"></i>
 
-Call
++91 8331961700
 
 </a>
 
@@ -321,328 +340,62 @@ Book Your Test
 </section>
 
 
-<!-- ================= PACKAGES ================= -->
 
-<section id="packages" class="packages">
-
-<div class="container">
-
-<div class="section-title">
-
-<h2>Popular Health Packages</h2>
-
-<p>
-
-Choose the package that best suits your healthcare needs.
-
-</p>
-
-</div>
-
-<div class="package-grid">
-
-
-<!-- Package 1 -->
-
-<div class="package-card">
-
-<img src="images/basic-fever.png" alt="Basic Fever Profile">
-
-<div class="package-content">
-
-<h3>Basic Fever Profile</h3>
-
-<p>
-
-Ideal for identifying common infections and fever-related illnesses.
-
-</p>
-
-<button onclick="toggleDescription('pkg1')">
-
-View Tests
-
-</button>
-
-<div class="description" id="pkg1">
-
-<ul>
-
-<li>Complete Blood Count</li>
-
-<li>Dengue</li>
-
-<li>Malaria</li>
-
-<li>Typhoid</li>
-
-<li>ESR</li>
-
-<li>Urine Analysis</li>
-
-</ul>
-
-</div>
-
-</div>
-
-</div>
-
-
-<!-- Package 2 -->
-
-<div class="package-card">
-
-<img src="images/advanced-screening.png" alt="Advanced Screening">
-
-<div class="package-content">
-
-<h3>Advanced Screening</h3>
-
-<p>
-
-Advanced preventive health package for regular health monitoring.
-
-</p>
-
-<button onclick="toggleDescription('pkg2')">
-
-View Tests
-
-</button>
-
-<div class="description" id="pkg2">
-
-<ul>
-
-<li>HbA1c</li>
-
-<li>Liver Function</li>
-
-<li>Kidney Function</li>
-
-<li>Lipid Profile</li>
-
-<li>Iron Profile</li>
-
-<li>Thyroid Profile</li>
-
-</ul>
-
-</div>
-
-</div>
-
-</div>
-
-
-<!-- Package 3 -->
-
-<div class="package-card">
-
-<img src="images/comprehensive-health.png" alt="Comprehensive Health">
-
-<div class="package-content">
-
-<h3>Comprehensive Health Checkup</h3>
-
-<p>
-
-Complete preventive healthcare package for overall wellness.
-
-</p>
-
-<button onclick="toggleDescription('pkg3')">
-
-View Tests
-
-</button>
-
-<div class="description" id="pkg3">
-
-<ul>
-
-<li>Vitamin D</li>
-
-<li>Vitamin B12</li>
-
-<li>CBC</li>
-
-<li>Diabetes Screening</li>
-
-<li>Kidney Function</li>
-
-<li>Liver Function</li>
-
-</ul>
-
-</div>
-
-</div>
-
-</div>
-
-
-<!-- Package 4 -->
-
-<div class="package-card">
-
-<img src="images/full-body-checkup.png" alt="Full Body Checkup">
-
-<div class="package-content">
-
-<h3>Full Body Checkup</h3>
-
-<p>
-
-Comprehensive screening for complete health evaluation.
-
-</p>
-
-<button onclick="toggleDescription('pkg4')">
-
-View Tests
-
-</button>
-
-<div class="description" id="pkg4">
-
-<ul>
-
-<li>Complete Blood Count</li>
-
-<li>HbA1c</li>
-
-<li>Kidney Function</li>
-
-<li>Liver Function</li>
-
-<li>Lipid Profile</li>
-
-<li>Thyroid Profile</li>
-
-</ul>
-
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-</div>
-
+<!-- ================= VIDEOS ================= -->
+<section id="videos" class="video-section">
+    <div class="container">
+        <div class="section-title">
+            <h2>MediHealthLife Videos</h2>
+            <p>Know more about our healthcare services.</p>
+        </div>
+        <div class="video-container">
+            <video controls preload="metadata" playsinline>
+                <source
+                    src="videos/WhatsApp%20Video%202026-11-20%20at%205.04.35%20PM.mp4"
+                    type="video/mp4">
+                Your browser does not support video playback.
+            </video>
+        </div>
+    </div>
 </section>
 
+<!-- ================= PACKAGES ================= -->
+<section id="packages" class="packages">
+    <div class="container">
+        <div class="section-title">
+            <h2>Our Health Packages</h2>
+            <p>Choose the package that best suits your healthcare needs.</p>
+        </div>
+        <div class="package-grid">
+            <div class="package-card">
+                <img src="images/Basic%20profile.png" alt="Basic Profile">
+                <div class="package-content">
+                    <h3>Basic Profile</h3>
+                    <p>Essential health screening package.</p>
+                    <a href="#booking" class="primary-btn">Book Now</a>
+                </div>
+            </div>
 
-<!-- ================= MORE PACKAGES ================= -->
+            <div class="package-card">
+                <img src="images/Cardiac%20risk%20profile.png" alt="Cardiac Risk Profile">
+                <div class="package-content">
+                    <h3>Cardiac Risk Profile</h3>
+                    <p>Diagnostic package for heart health risk assessment.</p>
+                    <a href="#booking" class="primary-btn">Book Now</a>
+                </div>
+            </div>
 
-<div class="container">
-
-<div class="package-grid">
-
-
-<!-- Package 5 -->
-
-<div class="package-card">
-
-<img src="images/mens-health.png" alt="Men's Health">
-
-<div class="package-content">
-
-<h3>Men's Health Checkup</h3>
-
-<p>
-
-Complete preventive health package designed for men's wellness.
-
-</p>
-
-<button onclick="toggleDescription('pkg5')">
-
-View Tests
-
-</button>
-
-<div class="description" id="pkg5">
-
-<ul>
-
-<li>Complete Blood Count</li>
-
-<li>Kidney Function Test</li>
-
-<li>Liver Function Test</li>
-
-<li>Vitamin D</li>
-
-<li>Vitamin B12</li>
-
-<li>PSA</li>
-
-<li>Thyroid Profile</li>
-
-</ul>
-
-</div>
-
-</div>
-
-</div>
-
-
-<!-- Package 6 -->
-
-<div class="package-card">
-
-<img src="images/pregnancy-test.png" alt="Pregnancy Test">
-
-<div class="package-content">
-
-<h3>Pregnancy & PCOD Profile</h3>
-
-<p>
-
-Essential diagnostic package for pregnancy and women's hormonal health.
-
-</p>
-
-<button onclick="toggleDescription('pkg6')">
-
-View Tests
-
-</button>
-
-<div class="description" id="pkg6">
-
-<ul>
-
-<li>Pregnancy Test</li>
-
-<li>PCOD Profile</li>
-
-<li>FSH</li>
-
-<li>LH</li>
-
-<li>Prolactin</li>
-
-<li>Vitamin D</li>
-
-<li>Thyroid Profile</li>
-
-</ul>
-
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-</div>
+            <div class="package-card">
+                <img src="images/female%20advanced%20profile.png" alt="Female Advanced Profile">
+                <div class="package-content">
+                    <h3>Female Advanced Profile</h3>
+                    <p>Advanced health screening package for women.</p>
+                    <a href="#booking" class="primary-btn">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
 
 
 <!-- ================= WHY CHOOSE US ================= -->
@@ -872,21 +625,10 @@ Fill in your details and our team will contact you shortly to schedule your home
 <input type="text" placeholder="Location" required>
 
 <select required>
-
-<option>Select Health Package</option>
-
-<option>Basic Fever Profile</option>
-
-<option>Advanced Screening</option>
-
-<option>Comprehensive Health</option>
-
-<option>Full Body Checkup</option>
-
-<option>Men's Health Checkup</option>
-
-<option>Pregnancy & PCOD</option>
-
+    <option value="">Select Health Package</option>
+    <option>Basic Profile</option>
+    <option>Cardiac Risk Profile</option>
+    <option>Female Advanced Profile</option>
 </select>
 
 <textarea rows="5"
@@ -1211,6 +953,8 @@ Across Hyderabad.
 <li><a href="#about">About</a></li>
 
 <li><a href="#packages">Packages</a></li>
+
+<li><a href="#videos">Videos</a></li>
 
 <li><a href="#booking">Book Test</a></li>
 
