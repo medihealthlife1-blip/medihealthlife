@@ -205,6 +205,18 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
 @media(max-width:600px){.header .header-container{gap:9px}.header .medi-search-wrap.header-search{width:100%;flex-basis:100%}.hero-buttons .secondary-btn{color:#fff!important;background:#123b66!important}}
 </style>
 
+
+<style>
+/* Search suggestions and clear CTA contrast */
+.header .medi-search-wrap.header-search{position:relative;z-index:10001;overflow:visible}
+.medi-search-suggestions{position:absolute;top:calc(100% + 9px);left:0;right:0;background:#fff;border:1px solid #d5e2ef;border-radius:14px;box-shadow:0 12px 28px rgba(12,42,75,.2);padding:6px;max-height:320px;overflow:auto;z-index:10002}
+.medi-search-suggestions[hidden]{display:none}
+.medi-suggestion{width:100%;display:flex;flex-direction:column;align-items:flex-start;gap:3px;padding:10px 12px;border:0;border-radius:9px;background:#fff;color:#123b66;text-align:left;cursor:pointer;font:inherit}
+.medi-suggestion:hover,.medi-suggestion:focus{background:#fff4c2;outline:2px solid #ffb52e}
+.medi-suggestion span{font-weight:700;font-size:14px}.medi-suggestion small{font-size:12px;color:#52677c}
+@media(max-width:600px){.medi-search-suggestions{max-height:260px}}
+</style>
+
 </head>
 
 <body>
@@ -264,8 +276,9 @@ WhatsApp
 <div class="medi-search-wrap header-search" role="search">
     <label class="sr-only" for="mediTestSearch">Search tests or packages</label>
     <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
-    <input id="mediTestSearch" type="search" placeholder="Search tests / packages" autocomplete="off">
+    <input id="mediTestSearch" type="search" placeholder="Search tests / packages" autocomplete="off" aria-controls="mediSearchSuggestions" aria-autocomplete="list">
     <button type="button" id="clearMediSearch" aria-label="Clear search">×</button>
+    <div id="mediSearchSuggestions" class="medi-search-suggestions" role="listbox" hidden></div>
 </div>
 
 </div>
@@ -319,7 +332,7 @@ Book a Test
 </a>
 
 <a href="#packages"
-class="secondary-btn">
+class="secondary-btn" style="background:#123b66!important;color:#ffffff!important;border:2px solid #123b66!important;display:inline-flex;align-items:center;justify-content:center;padding:12px 22px;border-radius:28px;font-weight:700;text-decoration:none;box-shadow:0 4px 12px rgba(18,59,102,.18);">
 
 View Packages
 
@@ -536,7 +549,7 @@ Book Your Test
             <a href="#contact">View contact details</a>
         </div>
         <div class="package-grid text-only-package-grid">
-            <div class="package-card text-only-package-card" data-search="basic profile complete blood picture cbp lipid profile liver function test lft urea creatinine uric acid tsh fasting blood sugar fbs glucose">
+            <div class="package-card text-only-package-card" data-search="basic profile general health routine checkup health screening preventive checkup blood test blood tests lab test diagnostic test cbc complete blood count complete blood picture cbp blood picture haemogram hemogram lipid cholesterol lipid profile fats triglycerides hdl ldl liver function liver function test lft sgpt sgot urea creatinine kidney function renal uric acid gout tsh thyroid thyroid stimulating hormone fasting blood sugar fbs glucose blood glucose diabetes diabetic sugar sugar test wellness routine health checkup">
                 <img class="package-ad-image" src="images/Basic%20profile.png" alt="Basic Profile health package advertisement">
                 <div class="package-content">
                     <h3>Basic Profile</h3>
@@ -545,7 +558,7 @@ Book Your Test
                     <a href="basic-profile.html" class="primary-btn">View Tests & Book</a>
                 </div>
             </div>
-            <div class="package-card text-only-package-card" data-search="cardiac risk profile peripheral smear blood picture cardiac risk markers cbp copper serum esr hba1c iron profile lipid profile lft renal profile testosterone thyroid profile tft toxic elements vitamin profile zinc glucose fasting">
+            <div class="package-card text-only-package-card" data-search="cardiac risk profile heart cardiac heart health heart checkup cardiovascular heart screening cardiac screening cardiac markers cardiac risk markers cholesterol lipid lipid profile hdl ldl triglycerides peripheral smear smear test blood picture cbp cbc complete blood count complete blood picture copper serum esr erythrocyte sedimentation rate hba1c a1c glycated haemoglobin glycated hemoglobin diabetes sugar glucose fasting blood sugar iron iron profile ferritin liver liver function lft sgpt sgot renal renal profile kidney kidney function urea creatinine testosterone male hormone thyroid thyroid profile tsh tft toxic elements heavy metals vitamin vitamins vitamin profile zinc glucose fasting fasting glucose diabetic blood test health screening">
                 <img class="package-ad-image" src="images/Cardiac%20risk%20profile.png" alt="Cardiac Risk Profile health package advertisement">
                 <div class="package-content">
                     <h3>Cardiac Risk Profile</h3>
@@ -554,7 +567,7 @@ Book Your Test
                     <a href="cardiac-risk-profile.html" class="primary-btn">View Tests & Book</a>
                 </div>
             </div>
-            <div class="package-card text-only-package-card" data-search="female advanced profile vitamin d 25 hydroxy peripheral smear ca 125 cancer marker calcium cbp complete urine analysis cue esr ferritin folic acid b9 glucose fasting hba1c iron profile kidney profile kft lipid profile lft microalbumin thyroid profile tft vitamin b12">
+            <div class="package-card text-only-package-card" data-search="female advanced profile women womens woman ladies women health ladies health female health advanced checkup preventive screening vitamin d vitamin d3 25 hydroxy bone health peripheral smear smear test ca 125 ca125 cancer marker ovarian marker calcium cbp cbc complete blood count complete blood picture blood picture complete urine analysis urine test urine routine cue esr erythrocyte sedimentation rate ferritin iron stores folic acid folate b9 vitamin b9 glucose fasting fasting glucose blood sugar sugar diabetes diabetic hba1c a1c glycated haemoglobin iron profile iron kidney profile kft kidney renal kidney function urea creatinine lipid profile cholesterol hdl ldl triglycerides lft liver liver function microalbumin urine albumin thyroid profile tsh tft vitamin b12 b12 cobalamin anaemia anemia health checkup blood test">
                 <img class="package-ad-image" src="images/female%20advanced%20profile.png" alt="Female Advanced Profile health package advertisement">
                 <div class="package-content">
                     <h3>Female Advanced Profile</h3>
@@ -1204,25 +1217,116 @@ target="_blank">
   const status=document.getElementById('mediSearchStatus');
   const clear=document.getElementById('clearMediSearch');
   const locationBox=document.getElementById('mediLocationResult');
-  const addressTerms=['ngos colony','b-725','ranga reddy','500070','telangana','address','location'];
-  function runSearch(){
-    const q=input.value.trim().toLowerCase();
-    const words=q.split(/\s+/).filter(Boolean);
-    let shown=0;
-    cards.forEach(card=>{
-      const hay=(card.innerText+' '+(card.getAttribute('data-search')||'')).toLowerCase();
-      const match=!q || words.every(word=>hay.includes(word));
-      card.hidden=!match;
-      if(match) shown++;
+  const suggestions=document.getElementById('mediSearchSuggestions');
+  const addressTerms=['ngos colony','b-725','ranga reddy','500070','telangana','address','location','bus stop'];
+  const aliases={
+    'sugar':['glucose','fbs','fasting blood sugar','hba1c','diabetes'],
+    'diabetes':['glucose','hba1c','fbs','fasting blood sugar','blood sugar','a1c'],
+    'blood sugar':['glucose','fbs','fasting glucose','hba1c'],
+    'high sugar':['glucose','hba1c','fbs'],
+    'cholesterol':['lipid','lipid profile','hdl','ldl','triglycerides','cardiac'],
+    'heart':['cardiac','cardiovascular','risk markers','lipid'],
+    'cardio':['cardiac','heart','lipid'],
+    'women':['female','women health','ladies'],
+    'woman':['female','women','ladies'],
+    'lady':['female','women','ladies'],
+    'ladies':['female','women','woman'],
+    'thyroid':['tsh','tft','thyroid profile'],
+    'kidney':['renal','creatinine','urea','kft'],
+    'renal':['kidney','creatinine','urea','kft'],
+    'liver':['lft','sgpt','sgot'],
+    'blood count':['cbp','cbc','complete blood picture','complete blood count'],
+    'cbc':['cbp','complete blood picture','complete blood count'],
+    'cbp':['cbc','complete blood picture','complete blood count'],
+    'vitamins':['vitamin','vitamin d','vitamin b12'],
+    'vitamin':['vitamins','vitamin d','vitamin b12'],
+    'fever':['basic profile','blood picture','cbp'],
+    'heart attack':['cardiac','heart','lipid'],
+    'gout':['uric acid'],
+    'urine':['cue','complete urine analysis','microalbumin'],
+    'uric':['uric acid','gout'],
+    'bone':['vitamin d','calcium'],
+    'anaemia':['iron profile','ferritin','folic acid','vitamin b12','blood picture'],
+    'anemia':['iron profile','ferritin','folic acid','vitamin b12','blood picture'],
+    'iron':['iron profile','ferritin'],
+    'weakness':['vitamin b12','vitamin d','iron profile','ferritin'],
+    'fatigue':['vitamin b12','vitamin d','iron profile','ferritin'],
+    'b12':['vitamin b12','cobalamin'],
+    'd3':['vitamin d','25 hydroxy'],
+    'hba1c':['a1c','glycated haemoglobin','diabetes'],
+    'a1c':['hba1c','glycated haemoglobin','diabetes'],
+    'ca125':['ca 125','ovarian marker'],
+    'pcod':['female advanced profile','hormonal health'],
+    'female':['women','ladies','female advanced profile'],
+    'fasting':['fbs','fasting glucose','glucose'],
+    'creatinine':['kidney','renal'],
+    'urea':['kidney','renal'],
+    'tsh':['thyroid','tft'],
+    'tft':['thyroid','tsh'],
+    'lft':['liver','sgpt','sgot'],
+    'kft':['kidney','renal','creatinine','urea'],
+    'esr':['erythrocyte sedimentation rate'],
+    'ferritin':['iron stores','iron profile'],
+    'folate':['folic acid','b9'],
+    'b9':['folic acid','folate'],
+    'microalbumin':['urine albumin','kidney'],
+    'testosterone':['male hormone'],
+    'zinc':['zinc serum'],
+    'copper':['copper serum'],
+    'blood test':['blood tests','diagnostic test','health screening'],
+    'checkup':['health checkup','health screening','routine checkup']
+  };
+  function norm(x){return (x||'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();}
+  function levenshtein(a,b){
+    if(Math.abs(a.length-b.length)>2)return 99;
+    let prev=Array.from({length:b.length+1},(_,i)=>i);
+    for(let i=1;i<=a.length;i++){let cur=[i];for(let j=1;j<=b.length;j++)cur[j]=Math.min(cur[j-1]+1,prev[j]+1,prev[j-1]+(a[i-1]===b[j-1]?0:1));prev=cur;}return prev[b.length];
+  }
+  function scoreCard(card,query){
+    const hay=norm(card.innerText+' '+card.getAttribute('data-search'));
+    const words=hay.split(' ');
+    const terms=query.split(' ').filter(Boolean);
+    let score=0;
+    terms.forEach(term=>{
+      const expanded=[term,...(aliases[term]||[])];
+      let best=0;
+      expanded.forEach(t=>{
+        if(hay.includes(t))best=Math.max(best,t.length>3?3:2);
+        else if(words.some(w=>w.startsWith(t)||t.startsWith(w)))best=Math.max(best,1.5);
+        else if(t.length>=4 && words.some(w=>levenshtein(t,w)<=1))best=Math.max(best,1);
+      });
+      score+=best;
     });
-    const addressMatch=!!q && addressTerms.some(term=>q.includes(term) || term.includes(q));
+    return score;
+  }
+  function hideSuggestions(){suggestions.hidden=true;suggestions.innerHTML='';}
+  function runSearch(){
+    const q=norm(input.value);
+    const ranked=cards.map(card=>({card,score:q?scoreCard(card,q):0}));
+    ranked.forEach(x=>{x.card.hidden=!!q && x.score===0;});
+    const shown=ranked.filter(x=>!x.card.hidden).length;
+    const addressMatch=!!q && addressTerms.some(term=>term.includes(q)||q.includes(term));
     locationBox.hidden=!addressMatch;
-    if(!q) status.textContent='Search by test name or package name.';
-    else if(addressMatch && shown===0) status.textContent='Address found.';
-    else status.textContent=shown+' package'+(shown===1?'':'s')+' found'+(addressMatch?' • Address also found.':'.');
+    if(!q){status.textContent='Search by test name, related words or package name.';hideSuggestions();return;}
+    status.textContent=shown+' matching package'+(shown===1?'':'s')+' found'+(addressMatch?' • Address also found.':'.');
+    const matches=ranked.filter(x=>x.score>0).sort((a,b)=>b.score-a.score).slice(0,5);
+    suggestions.innerHTML='';
+    matches.forEach(({card})=>{
+      const b=document.createElement('button');b.type='button';b.className='medi-suggestion';b.setAttribute('role','option');
+      const title=card.querySelector('h3')?.textContent||'Health package';
+      const price=card.querySelector('.package-price')?.textContent||'';
+      b.innerHTML='<span>'+title+'</span><small>'+price+' · View package</small>';
+      b.addEventListener('click',()=>{input.value=title;runSearch();hideSuggestions();document.getElementById('packages').scrollIntoView({behavior:'smooth'});});
+      suggestions.appendChild(b);
+    });
+    if(addressMatch){const b=document.createElement('button');b.type='button';b.className='medi-suggestion';b.setAttribute('role','option');b.innerHTML='<span>Our address</span><small>NGOs Colony Bus Stop · PIN 500070</small>';b.addEventListener('click',()=>{hideSuggestions();document.getElementById('contact').scrollIntoView({behavior:'smooth'});});suggestions.appendChild(b);}
+    suggestions.hidden=suggestions.children.length===0;
   }
   input.addEventListener('input',runSearch);
+  input.addEventListener('focus',()=>{if(input.value.trim())runSearch();});
+  document.addEventListener('click',e=>{if(!e.target.closest('.header-search'))hideSuggestions();});
   clear.addEventListener('click',()=>{input.value='';runSearch();input.focus();});
+  input.addEventListener('keydown',e=>{if(e.key==='Escape')hideSuggestions();if(e.key==='Enter'){const first=suggestions.querySelector('button');if(first){e.preventDefault();first.click();}}});
 })();
 </script>
 
