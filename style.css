@@ -1573,3 +1573,15 @@ END OF STYLE.CSS
         max-height: 58px !important;
     }
 }
+
+
+/* Desktop logo enlargement only */
+@media screen and (min-width: 601px) {
+    .header .logo img {
+        width: 190px !important;
+        max-width: 190px !important;
+        height: 75px !important;
+        max-height: 75px !important;
+        object-fit: contain !important;
+    }
+}
