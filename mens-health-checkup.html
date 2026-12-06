@@ -6,7 +6,7 @@
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;color:#18365b;background:#f4f9ff;line-height:1.6}
 header{background:#fff;padding:18px 5%;display:flex;justify-content:space-between;align-items:center;gap:15px;box-shadow:0 2px 12px #15365b12}
-header a{color:#087bdc;text-decoration:none;font-weight:700}main{max-width:960px;margin:38px auto;padding:0 20px}
+header a{color:#087bdc;text-decoration:none;font-weight:700}main{max-width:900px;margin:38px auto;padding:0 20px}
 .card{background:#fff;border-radius:18px;padding:clamp(22px,4vw,40px);box-shadow:0 12px 35px #15365b12}
 h1{font-size:clamp(28px,4vw,40px);margin:0 0 8px}.summary{color:#52677f;margin-top:0}
 .price{font-size:34px;font-weight:800;color:#07894b;margin:15px 0 0}.regular{color:#65778a;margin:0 0 18px}
@@ -16,15 +16,76 @@ td.count{text-align:right;color:#087bdc;font-weight:700;white-space:nowrap}.note
 .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}.btn{display:inline-block;padding:13px 20px;border-radius:30px;background:#0785ed;color:#fff;text-decoration:none;font-weight:700}.btn.whatsapp{background:#19bd68}
 .package-poster{display:block;width:100%;max-width:650px;max-height:650px;object-fit:contain;margin:18px auto 24px;border-radius:14px;background:#f5faff}.address{margin-top:24px;padding:16px;background:#f2f8ff;border-radius:12px}
 @media(max-width:560px){header{flex-wrap:wrap}td{padding:11px 7px}}
-</style></head><body>
-<header><strong>Medi Health – Diagnostics at Doorstep</strong><a href="index.html#packages">← All Packages</a></header>
-<main><article class="card"><h1>Men's Health Checkup</h1>
+</style><style>
+
+/* =========================================
+   CONSISTENT PACKAGE DETAIL CLOSE BUTTON
+========================================= */
+.card,
+.detail-card {
+    position: relative;
+}
+
+.close-btn {
+    position: absolute;
+    top: 12px;
+    right: 14px;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #e5eaf0;
+    border-radius: 50%;
+    background: #f1f5f9;
+    color: #16355b;
+    font-family: Arial, sans-serif;
+    font-size: 21px;
+    font-weight: 600;
+    line-height: 1;
+    text-decoration: none;
+    cursor: pointer;
+    z-index: 10;
+    transition: background .2s ease, color .2s ease, transform .2s ease;
+}
+
+.close-btn:hover {
+    background: #16355b;
+    color: #fff;
+    transform: rotate(90deg);
+}
+
+.close-btn:focus-visible {
+    outline: 3px solid rgba(0,119,255,.35);
+    outline-offset: 3px;
+}
+
+@media (max-width: 576px) {
+    .close-btn {
+        top: 10px;
+        right: 10px;
+        width: 30px;
+        height: 30px;
+        font-size: 19px;
+    }
+}
+
+</style>
+</head><body>
+<header><strong>Medi Health – Diagnostics at Doorstep</strong></header>
+<main><article class="card">
+<a class="close-btn" href="index.html#packages" aria-label="Close" title="Close">×</a>
+<h1>Men's Health Checkup</h1>
 <img class="package-poster" src="images/mens-health-checkup.webp" alt="Men's Health Checkup advertisement">
 <p class="summary">Package details transcribed from the supplied Medi Health advertisement.</p>
 <div class="price">Offer price: ₹3,499</div><p class="regular">General price shown on advertisement: ₹13,999</p>
 <p class="total">Total: 92 tests (as advertised)</p><h2>Tests included (as shown on advertisement)</h2>
 <table><tbody><tr><td>Kidney Function</td><td class='count'>As shown</td></tr><tr><td>Calcium</td><td class='count'>As shown</td></tr><tr><td>Vitamin D</td><td class='count'>As shown</td></tr><tr><td>Iron Profile</td><td class='count'>As shown</td></tr><tr><td>Thyroid Function</td><td class='count'>As shown</td></tr><tr><td>Lipid Profile</td><td class='count'>As shown</td></tr><tr><td>Vitamin B12</td><td class='count'>As shown</td></tr><tr><td>CEA – Tumor Marker</td><td class='count'>As shown</td></tr><tr><td>CEA – Hormone Level (wording as printed)</td><td class='count'>As shown</td></tr><tr><td>Testosterone – Hormone Level</td><td class='count'>As shown</td></tr><tr><td>Complete Urine Examination</td><td class='count'>As shown</td></tr><tr><td>HbA1c Test</td><td class='count'>As shown</td></tr><tr><td>Fasting Blood Sugar</td><td class='count'>As shown</td></tr><tr><td>PSA Test</td><td class='count'>Shown in poster</td></tr></tbody></table>
 <p class="note">The advertisement gives an overall test total but does not provide a separate count for every listed test/profile. Test names are transcribed from the poster. Please confirm package details and availability with Medi Health before booking.</p>
-<div class="actions"><a class="btn" href="tel:+918331961700">Call 8331961700</a><a class="btn whatsapp" href="https://wa.me/918331961700?text=Hello%20Medi%20Health%2C%20I%20would%20like%20to%20enquire%20about%20the%20Men%27s%20Health%20Checkup%20package.%20Please%20share%20the%20booking%20details." target="_blank" rel="noopener">Book on WhatsApp</a></div>
 <div class="address"><strong>Medi Health address</strong><br>NGOs Colony Bus Stop, Plot No. B-725, Ranga Reddy District, Telangana – 500070</div>
+<div class="actions">
+        <a class="btn" href="tel:+918331961700">Call 8331961700</a>
+        <a class="btn whatsapp" href="https://wa.me/918331961700?text=Hello%20Medi%20Health%2C%20I%20would%20like%20to%20enquire%20about%20the%20Men%27s%20Health%20Checkup%20package.%20Please%20share%20the%20booking%20details." target="_blank" rel="noopener">Book on WhatsApp</a>
+        </div>
+
 </article></main></body></html>
