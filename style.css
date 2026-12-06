@@ -1557,3 +1557,19 @@ END OF STYLE.CSS
     }
 
 }
+/* Medi Health - Improved Header Logo */
+.header .logo img {
+    width: 145px !important;
+    max-width: 145px !important;
+    height: auto !important;
+    max-height: 65px !important;
+    object-fit: contain !important;
+}
+
+@media (max-width: 600px) {
+    .header .logo img {
+        width: 140px !important;
+        max-width: 140px !important;
+        max-height: 58px !important;
+    }
+}
