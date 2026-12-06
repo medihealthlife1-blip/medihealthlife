@@ -24,11 +24,68 @@
     .book { background:#087bdc; color:#fff; } .call { background:#123b66; color:#fff; }
     @media(max-width:600px) { .test-list { columns:1; } }
   </style>
+<style>
+
+/* =========================================
+   CONSISTENT PACKAGE DETAIL CLOSE BUTTON
+========================================= */
+.card,
+.detail-card {
+    position: relative;
+}
+
+.close-btn {
+    position: absolute;
+    top: 12px;
+    right: 14px;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #e5eaf0;
+    border-radius: 50%;
+    background: #f1f5f9;
+    color: #16355b;
+    font-family: Arial, sans-serif;
+    font-size: 21px;
+    font-weight: 600;
+    line-height: 1;
+    text-decoration: none;
+    cursor: pointer;
+    z-index: 10;
+    transition: background .2s ease, color .2s ease, transform .2s ease;
+}
+
+.close-btn:hover {
+    background: #16355b;
+    color: #fff;
+    transform: rotate(90deg);
+}
+
+.close-btn:focus-visible {
+    outline: 3px solid rgba(0,119,255,.35);
+    outline-offset: 3px;
+}
+
+@media (max-width: 576px) {
+    .close-btn {
+        top: 10px;
+        right: 10px;
+        width: 30px;
+        height: 30px;
+        font-size: 19px;
+    }
+}
+
+</style>
 </head>
 <body>
   <main class="detail-wrap">
     <article class="detail-card">
-      <p><a href="index.html#packages">← Back to all packages</a></p>
+<a class="close-btn" href="index.html#packages" aria-label="Close" title="Close">×</a>
+
+      
       <h1>Women&#x27;s Hair Fall Test</h1>
       <p>A diagnostic package featuring tests listed on the Medi Health promotional poster.</p>
       <div class="price">₹3,399</div>
@@ -45,9 +102,9 @@
       </ul>
       <p class="note">The poster lists these 7 test names. Please confirm the exact test components and preparation requirements with Medi Health before booking.</p>
       <div class="actions">
-        <a class="book" href="https://wa.me/918331961700?text=Hello%20Medi%20Health%2C%20I%20would%20like%20to%20book%20the%20Women%27s%20Hair%20Fall%20Test%20package%20%28%E2%82%B93%2C399%29.%20Please%20share%20availability%20and%20details." target="_blank" rel="noopener">Book on WhatsApp</a>
         <a class="call" href="tel:+918331961700">Call +91 83319 61700</a>
-      </div>
+        <a class="book" href="https://wa.me/918331961700?text=Hello%20Medi%20Health%2C%20I%20would%20like%20to%20book%20the%20Women%27s%20Hair%20Fall%20Test%20package%20%28%E2%82%B93%2C399%29.%20Please%20share%20availability%20and%20details." target="_blank" rel="noopener">Book on WhatsApp</a>
+        </div>
     </article>
   </main>
 </body>
