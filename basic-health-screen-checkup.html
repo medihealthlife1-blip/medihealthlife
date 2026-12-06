@@ -24,11 +24,68 @@
     .book { background:#087bdc; color:#fff; } .call { background:#123b66; color:#fff; }
     @media(max-width:600px) { .test-list { columns:1; } }
   </style>
+<style>
+
+/* =========================================
+   CONSISTENT PACKAGE DETAIL CLOSE BUTTON
+========================================= */
+.card,
+.detail-card {
+    position: relative;
+}
+
+.close-btn {
+    position: absolute;
+    top: 12px;
+    right: 14px;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #e5eaf0;
+    border-radius: 50%;
+    background: #f1f5f9;
+    color: #16355b;
+    font-family: Arial, sans-serif;
+    font-size: 21px;
+    font-weight: 600;
+    line-height: 1;
+    text-decoration: none;
+    cursor: pointer;
+    z-index: 10;
+    transition: background .2s ease, color .2s ease, transform .2s ease;
+}
+
+.close-btn:hover {
+    background: #16355b;
+    color: #fff;
+    transform: rotate(90deg);
+}
+
+.close-btn:focus-visible {
+    outline: 3px solid rgba(0,119,255,.35);
+    outline-offset: 3px;
+}
+
+@media (max-width: 576px) {
+    .close-btn {
+        top: 10px;
+        right: 10px;
+        width: 30px;
+        height: 30px;
+        font-size: 19px;
+    }
+}
+
+</style>
 </head>
 <body>
   <main class="detail-wrap">
     <article class="detail-card">
-      <p><a href="index.html#packages">← Back to all packages</a></p>
+<a class="close-btn" href="index.html#packages" aria-label="Close" title="Close">×</a>
+
+      
       <h1>Basic Health Screen Check Up</h1>
       <p>A basic health screening package. The poster states 52 tests and highlights the following test groups.</p>
       <div class="price">₹699</div>
@@ -47,9 +104,9 @@
       </ul>
       <p class="note">The poster displays 52 total tests but names these 9 test groups. The complete analyte-wise list is not shown on the poster; please confirm the full list with Medi Health.</p>
       <div class="actions">
-        <a class="book" href="https://wa.me/918331961700?text=Hello%20Medi%20Health%2C%20I%20would%20like%20to%20book%20the%20Basic%20Health%20Screen%20Check%20Up%20package%20%28%E2%82%B9699%29.%20Please%20share%20availability%20and%20details." target="_blank" rel="noopener">Book on WhatsApp</a>
         <a class="call" href="tel:+918331961700">Call +91 83319 61700</a>
-      </div>
+        <a class="book" href="https://wa.me/918331961700?text=Hello%20Medi%20Health%2C%20I%20would%20like%20to%20book%20the%20Basic%20Health%20Screen%20Check%20Up%20package%20%28%E2%82%B9699%29.%20Please%20share%20availability%20and%20details." target="_blank" rel="noopener">Book on WhatsApp</a>
+        </div>
     </article>
   </main>
 </body>
