@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Individual Lab Tests & Prices | Medi Health</title>
+<link rel="stylesheet" href="style.css">
+<style>
+:root{--mh-blue:#123b66;--mh-accent:#087bdc;--mh-green:#07894b}
+body{font-family:Poppins,Arial,sans-serif;background:#f5faff;color:#18365b;margin:0}
+.catalogue{max-width:1100px;margin:38px auto;padding:0 18px 60px}
+.catalogue-head{text-align:center;margin-bottom:24px}
+.catalogue-head h1{font-size:clamp(26px,4vw,38px);margin:0 0 8px}
+.catalogue-head p{color:#66788d;margin:0}
+.search-row{display:flex;gap:10px;flex-wrap:wrap;margin:24px 0 12px}
+.search-row input{flex:1;min-width:220px;padding:14px 16px;border:1px solid #d5e1ee;border-radius:12px;font:inherit;background:white}
+.count{color:#66788d;font-size:14px;margin:10px 2px 16px}
+.test-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.test-card{background:white;border:1px solid #e2ebf4;border-radius:14px;padding:17px;display:flex;align-items:center;justify-content:space-between;gap:14px;text-decoration:none;color:inherit;box-shadow:0 3px 12px rgba(20,55,90,.04);transition:.18s}
+.test-card:hover{border-color:#8bbce8;transform:translateY(-1px);box-shadow:0 6px 18px rgba(20,55,90,.09)}
+.test-name{font-weight:650;line-height:1.45}
+.test-code{font-size:12px;color:#8291a3;margin-top:5px}
+.test-price{font-size:19px;font-weight:800;color:var(--mh-green);white-space:nowrap}
+.empty{background:white;padding:24px;border-radius:12px;text-align:center;color:#66788d}
+.back-link{display:inline-block;margin-bottom:16px;color:var(--mh-accent);text-decoration:none;font-weight:600}
+@media(max-width:650px){.test-grid{grid-template-columns:1fr}.catalogue{margin-top:22px}.test-card{padding:15px}.test-price{font-size:18px}}
+</style>
+</head>
+<body>
+<main class="catalogue">
+<a class="back-link" href="index.html">← Back to Medi Health</a>
+<header class="catalogue-head"><h1>Individual Lab Tests</h1><p>Browse all available tests and view the individual price.</p></header>
+<div class="search-row"><input id="testSearch" type="search" placeholder="Search by test name or test code…" autocomplete="off" aria-label="Search tests"></div>
+<div class="count" id="resultCount" aria-live="polite"></div>
+<div class="test-grid" id="testGrid"></div>
+<div class="empty" id="emptyState" hidden>No tests found. Try another search term.</div>
+</main>
+<script src="tests-data.js"></script>
+<script>
+const tests=window.MEDI_HEALTH_TESTS||[];
+const grid=document.getElementById('testGrid'), search=document.getElementById('testSearch');
+function render(){
+ const q=search.value.trim().toLowerCase();
+ const filtered=tests.filter(t=>(t.name+' '+t.code).toLowerCase().includes(q));
+ document.getElementById('resultCount').textContent=`Showing ${filtered.length} of ${tests.length} tests`;
+ grid.innerHTML=filtered.map(t=>`<a class="test-card" href="test-details.html?code=${encodeURIComponent(t.code)}"><span><span class="test-name">${escapeHtml(t.name)}</span><span class="test-code">${escapeHtml(t.code)}</span></span><span class="test-price">₹${escapeHtml(t.price)}</span></a>`).join('');
+ document.getElementById('emptyState').hidden=filtered.length!==0;
+}
+function escapeHtml(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+search.addEventListener('input',render);render();
+</script>
+</body></html>
