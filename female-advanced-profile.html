@@ -27,14 +27,71 @@ td.count{text-align:right;color:#087bdc;font-weight:700;white-space:nowrap}
 @media(max-width:560px){header{flex-wrap:wrap}td{padding:11px 7px}}
 </style>
 <style>.package-poster{display:block;width:100%;max-width:560px;max-height:560px;object-fit:contain;margin:18px auto 24px;border-radius:14px;background:#f5faff}</style>
+<style>
+
+/* =========================================
+   CONSISTENT PACKAGE DETAIL CLOSE BUTTON
+========================================= */
+.card,
+.detail-card {
+    position: relative;
+}
+
+.close-btn {
+    position: absolute;
+    top: 12px;
+    right: 14px;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #e5eaf0;
+    border-radius: 50%;
+    background: #f1f5f9;
+    color: #16355b;
+    font-family: Arial, sans-serif;
+    font-size: 21px;
+    font-weight: 600;
+    line-height: 1;
+    text-decoration: none;
+    cursor: pointer;
+    z-index: 10;
+    transition: background .2s ease, color .2s ease, transform .2s ease;
+}
+
+.close-btn:hover {
+    background: #16355b;
+    color: #fff;
+    transform: rotate(90deg);
+}
+
+.close-btn:focus-visible {
+    outline: 3px solid rgba(0,119,255,.35);
+    outline-offset: 3px;
+}
+
+@media (max-width: 576px) {
+    .close-btn {
+        top: 10px;
+        right: 10px;
+        width: 30px;
+        height: 30px;
+        font-size: 19px;
+    }
+}
+
+</style>
 </head>
 <body>
 <header>
 <strong>Medi Health – Diagnostics at Doorstep</strong>
-<a href="index.html#packages">← All Packages</a>
+
 </header>
 <main>
 <article class="card">
+<a class="close-btn" href="index.html#packages" aria-label="Close" title="Close">×</a>
+
 <h1>Female Advanced Profile</h1>
 <img class="package-poster" src="images/female%20advanced%20profile.png" alt="Female Advanced Profile advertisement">
 <p class="summary">Advanced health screening package for women.</p>
@@ -45,9 +102,9 @@ td.count{text-align:right;color:#087bdc;font-weight:700;white-space:nowrap}
 <table><tbody><tr><td>Vitamin D, 25-Hydroxy</td></tr><tr><td>Blood Picture – Peripheral Smear Examination</td></tr><tr><td>CA-125 Cancer Marker</td></tr><tr><td>Calcium</td></tr><tr><td>Complete Blood Picture (CBP)</td></tr><tr><td>Complete Urine Analysis (CUE)</td></tr><tr><td>Erythrocyte Sedimentation Rate (ESR)</td></tr><tr><td>Ferritin</td></tr><tr><td>Folic Acid (Vitamin B9)</td></tr><tr><td>Glucose Fasting (F)</td></tr><tr><td>Glycosylated Hemoglobin (HbA1c)</td></tr><tr><td>Iron Profile-I</td></tr><tr><td>Kidney Profile (KFT)</td></tr><tr><td>Lipid Profile</td></tr><tr><td>Liver Function Test (LFT)</td></tr><tr><td>Microalbumin – Random</td></tr><tr><td>Thyroid Profile-I (TFT)</td></tr><tr><td>Vitamin B12</td></tr></tbody></table>
 <p class="note">Prices and test availability may change. Please confirm with Medi Health before booking. Test selection should be discussed with a qualified healthcare professional.</p>
 <div class="actions">
-<a class="btn" href="tel:+918331961700">Call 8331961700</a>
-<a class="btn whatsapp" href="https://wa.me/918331961700?text=Hello%20Medi%20Health%2C%20I%20would%20like%20to%20enquire%20about%20the%20Female%20Advanced%20Profile%20package.%20Please%20share%20the%20booking%20details." target="_blank" rel="noopener">Book on WhatsApp</a>
-</div>
+        <a class="btn" href="tel:+918331961700">Call 8331961700</a>
+        <a class="btn whatsapp" href="https://wa.me/918331961700?text=Hello%20Medi%20Health%2C%20I%20would%20like%20to%20enquire%20about%20the%20Female%20Advanced%20Profile%20package.%20Please%20share%20the%20booking%20details." target="_blank" rel="noopener">Book on WhatsApp</a>
+        </div>
 </article>
 </main>
 </body>
