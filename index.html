@@ -766,63 +766,26 @@ Book Now
 </div>
 </div>
 </section>
-<!-- ================= TESTIMONIALS ================= -->
-<section class="testimonials">
-<div class="container">
-<div class="section-title">
-<h2>What Our Patients Say</h2>
-<p>
+<!-- ================= CUSTOMER REVIEWS ================= -->
+<section class="testimonials" id="customer-reviews">
+  <div class="container">
+    <div class="section-title">
+      <h2>What Our Patients Say</h2>
+      <p>Customer experiences shared with MediHealth.</p>
+    </div>
 
-Trusted by families across Hyderabad.
-
-</p>
-</div>
-<div class="testimonial-grid">
-<div class="testimonial-card">
-<div class="stars">
-
-★★★★★
-
-</div>
-<p>
-
-Excellent doorstep blood collection service. Reports were delivered quickly and the staff was very professional.
-
-</p>
-<h4>Ramesh Kumar</h4>
-<span>Hyderabad</span>
-</div>
-<div class="testimonial-card">
-<div class="stars">
-
-★★★★★
-
-</div>
-<p>
-
-Affordable packages and hassle-free booking. Highly recommended.
-
-</p>
-<h4>Sneha Reddy</h4>
-<span>Hyderabad</span>
-</div>
-<div class="testimonial-card">
-<div class="stars">
-
-★★★★★
-
-</div>
-<p>
-
-Very hygienic collection process. Received reports on WhatsApp the same day.
-
-</p>
-<h4>Anil Sharma</h4>
-<span>Hyderabad</span>
-</div>
-</div>
-</div>
+    <div id="reviewsStatus" class="reviews-status" role="status" aria-live="polite">
+      Loading customer reviews...
+    </div>
+    <div id="testimonialGrid" class="testimonial-grid" aria-live="polite"></div>
+    <div class="reviews-pagination">
+      <button id="loadMoreReviews" class="primary-btn" type="button" hidden>
+        Load More Reviews
+      </button>
+    </div>
+  </div>
 </section>
+
 <!-- ================= FAQ ================= -->
 <section class="faq">
 <div class="container">
@@ -1157,6 +1120,6 @@ Across Hyderabad.
   input.addEventListener('keydown',e=>{if(e.key==='Escape')hideSuggestions();if(e.key==='Enter'){const first=suggestions.querySelector('button');if(first){e.preventDefault();first.click();}}});
 })();
 </script>
-<script src="script.js"></script>
+<script src="script.js"></script>\n<script type="module" src="reviews.js"></script>
 </body>
 </html>
