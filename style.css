@@ -1585,3 +1585,34 @@ END OF STYLE.CSS
         object-fit: contain !important;
     }
 }
+
+
+/* Customer reviews loaded from Firebase */
+.reviews-status{
+    text-align:center;
+    color:var(--grey);
+    margin:0 auto 24px;
+    font-size:14px;
+}
+.review-text{
+    overflow-wrap:anywhere;
+    white-space:pre-wrap;
+}
+.review-date{
+    display:block;
+    margin-top:8px;
+    color:var(--grey);
+    font-size:13px;
+}
+.reviews-pagination{
+    display:flex;
+    justify-content:center;
+    margin-top:28px;
+}
+.reviews-pagination button[hidden]{
+    display:none;
+}
+.reviews-pagination button:disabled{
+    opacity:.65;
+    cursor:wait;
+}
